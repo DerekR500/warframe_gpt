@@ -1,0 +1,3970 @@
+[
+  {
+    "name": "Ash",
+    "health": 455,
+    "shield": 270,
+    "armor": 105,
+    "power": 100,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "<DT_SLASH_COLOR>Slash Status Effects inflicted on enemies do |DAMAGE|% increased damage and last |DURATION|% longer.",
+    "abilities": [
+      {
+        "name": "Shuriken",
+        "description": "Launches a spinning blade of pain, dealing high damage and impaling enemies to walls."
+      },
+      {
+        "name": "Smoke Screen",
+        "description": "Drops a smoke bomb that stuns enemies and obscures their vision, rendering Ash invisible for a short time."
+      },
+      {
+        "name": "Teleport",
+        "description": "Teleport to a target and perform a Finisher. If the finisher kills the target, Ash regains a portion of the energy spent."
+      },
+      {
+        "name": "Blade Storm",
+        "description": "Project fierce Shadow Clones of Ash upon groups of distant enemies. Join the fray using Teleport. The Shadow Clones can be upgraded with mods."
+      }
+    ]
+  },
+  {
+    "name": "Ash Prime",
+    "health": 455,
+    "shield": 365,
+    "armor": 185,
+    "power": 100,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "naramon",
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "<DT_SLASH>Slash Status Effects inflicted on enemies do |DAMAGE|% increased damage and last |DURATION|% longer.",
+    "abilities": [
+      {
+        "name": "Shuriken",
+        "description": "Launches a spinning blade of pain, dealing high damage and impaling enemies to walls."
+      },
+      {
+        "name": "Smoke Screen",
+        "description": "Drops a smoke bomb that stuns enemies and obscures their vision, rendering Ash invisible for a short time."
+      },
+      {
+        "name": "Teleport",
+        "description": "Teleport to a target and perform a Finisher. If the finisher kills the target, Ash regains a portion of the energy spent."
+      },
+      {
+        "name": "Blade Storm",
+        "description": "Project fierce Shadow Clones of Ash upon groups of distant enemies. Join the fray using Teleport. The Shadow Clones can be upgraded with mods."
+      }
+    ]
+  },
+  {
+    "name": "Atlas",
+    "health": 270,
+    "shield": 270,
+    "armor": 475,
+    "power": 175,
+    "sprintSpeed": 0.89999998,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Becomes immune to Knockdown effects while on the ground.",
+    "abilities": [
+      {
+        "name": "Landslide",
+        "description": "Bash enemies with an explosive sliding punch, repeat up to three times for a combo attack. Each hit in the three-punch combo increases the radius of the attack. Energy cost is reduced with each hit of Landslide. Install mods on the Landslide Fists to boost stats."
+      },
+      {
+        "name": "Tectonics",
+        "description": "Summon a Bulwark rock-wall, activate again to send the rocks crashing toward the enemy. Bulwarks attacked by enemies release an area-of-effect Slash powered by the Health it has lost."
+      },
+      {
+        "name": "Petrify",
+        "description": "Atlas' hardened gaze will fossilize foes increasing the damage they take, heal Rumblers, and create Petrified Bulwarks. When shattered, petrified enemies drop healing Rubble for Atlas."
+      },
+      {
+        "name": "Rumblers",
+        "description": "Summon two elemental stone brawlers to the melee. Summoning petrifies enemies in close proximity to Atlas. When finished, Rumblers collapse into a pile of healing Rubble."
+      }
+    ]
+  },
+  {
+    "name": "Atlas Prime",
+    "health": 550,
+    "shield": 455,
+    "armor": 500,
+    "power": 215,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Becomes immune to Knockdown effects while on the ground.",
+    "abilities": [
+      {
+        "name": "Landslide",
+        "description": "Bash enemies with an explosive sliding punch, repeat up to three times for a combo attack. Each hit in the three-punch combo increases the radius of the attack. Energy cost is reduced with each hit of Landslide. Install mods on the Landslide Fists to boost stats."
+      },
+      {
+        "name": "Tectonics",
+        "description": "Summon a Bulwark rock-wall, activate again to send the rocks crashing toward the enemy. Bulwarks attacked by enemies release an area-of-effect Slash powered by the Health it has lost."
+      },
+      {
+        "name": "Petrify",
+        "description": "Atlas' hardened gaze will fossilize foes increasing the damage they take, heal Rumblers, and create Petrified Bulwarks. When shattered, petrified enemies drop healing Rubble for Atlas."
+      },
+      {
+        "name": "Rumblers",
+        "description": "Summon two elemental stone brawlers to the melee. Summoning petrifies enemies in close proximity to Atlas. When finished, Rumblers collapse into a pile of healing Rubble."
+      }
+    ]
+  },
+  {
+    "name": "Banshee",
+    "health": 270,
+    "shield": 270,
+    "armor": 105,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Weapon noises are hushed so that enemies cannot hear them.",
+    "abilities": [
+      {
+        "name": "Sonic Boom",
+        "description": "Banshee emits a sonic shockwave that pushes targets in range with enough force to incapacitate or kill attackers."
+      },
+      {
+        "name": "Sonar",
+        "description": "Using acoustic location, Banshee's Sonar power finds and tracks enemies, and exposes critical weak spots to everyone in your squad."
+      },
+      {
+        "name": "Silence",
+        "description": "Using Silence surrounds Banshee in an aura that stuns enemies and will limit their perceptions and tactical response to gunfire and Warframe attacks."
+      },
+      {
+        "name": "Sound Quake",
+        "description": "Channeling all of her acoustic energy into the environment, Banshee uses ultrasonic reverberations to violently shake the ground."
+      }
+    ]
+  },
+  {
+    "name": "Banshee Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 135,
+    "power": 215,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "madurai",
+      "madurai",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Weapon noises are hushed so that enemies cannot hear them.",
+    "abilities": [
+      {
+        "name": "Sonic Boom",
+        "description": "Banshee emits a sonic shockwave that pushes targets in range with enough force to incapacitate or kill attackers."
+      },
+      {
+        "name": "Sonar",
+        "description": "Using acoustic location, Banshee's Sonar power finds and tracks enemies, and exposes critical weak spots to everyone in your squad."
+      },
+      {
+        "name": "Silence",
+        "description": "Using Silence surrounds Banshee in an aura that stuns enemies and will limit their perceptions and tactical response to gunfire and Warframe attacks."
+      },
+      {
+        "name": "Sound Quake",
+        "description": "Channeling all of her acoustic energy into the environment, Banshee uses ultrasonic reverberations to violently shake the ground."
+      }
+    ]
+  },
+  {
+    "name": "Baruuk",
+    "health": 180,
+    "shield": 270,
+    "armor": 185,
+    "power": 200,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "vazarin",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Each projectile dodged, each enemy lulled or disarmed, erodes Baruuk's restraint and fuels the storm within. As Baruuk's restraint is diminished he becomes up to |PERCENT|% more resistant to damage.",
+    "abilities": [
+      {
+        "name": "Elude",
+        "description": "Dodge all incoming projectiles, but only while not attacking. Use again to deactivate this ability."
+      },
+      {
+        "name": "Lull",
+        "description": "A calming wave slows enemies until they fall into a slumber. Enemies woken by damage will be confused and disoriented. Short-term amnesia means all waking enemies forget anything that happened before the lull."
+      },
+      {
+        "name": "Desolate Hands",
+        "description": "Summon a bevy of orbiting daggers to seek out enemy guns, destroying them with a small explosion. Combine with Elude to double the range."
+      },
+      {
+        "name": "Serene Storm",
+        "description": "With his Restraint eroded, Baruuk commands the Desert Wind to deliver powerful radial strikes with his fists and feet. Each moment commanding the storm restores his Restraint."
+      }
+    ]
+  },
+  {
+    "name": "Baruuk Prime",
+    "health": 180,
+    "shield": 365,
+    "armor": 240,
+    "power": 200,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Each projectile dodged, each enemy lulled or disarmed, erodes Baruuk's restraint and fuels the storm within. As Baruuk's restraint is diminished he becomes up to |PERCENT|% more resistant to damage.",
+    "abilities": [
+      {
+        "name": "Elude",
+        "description": "Dodge all incoming projectiles, but only while not attacking. Use again to deactivate this ability."
+      },
+      {
+        "name": "Lull",
+        "description": "A calming wave slows enemies until they fall into a slumber. Enemies woken by damage will be confused and disoriented. Short-term amnesia means all waking enemies forget anything that happened before the lull."
+      },
+      {
+        "name": "Desolate Hands",
+        "description": "Summon a bevy of orbiting daggers to seek out enemy guns, destroying them with a small explosion. Combine with Elude to double the range."
+      },
+      {
+        "name": "Serene Storm",
+        "description": "With his Restraint eroded, Baruuk commands the Desert Wind to deliver powerful radial strikes with his fists and feet. Each moment commanding the storm restores his Restraint."
+      }
+    ]
+  },
+  {
+    "name": "Bonewidow",
+    "health": 1880,
+    "shield": 430,
+    "armor": 480,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [],
+    "aura": null,
+    "passiveDescription": null,
+    "abilities": [
+      {
+        "name": "Meathook",
+        "description": "Skewer and hold a target, siphoning their health. Use again to hurl the victim damaging them and anyone near the impact site."
+      },
+      {
+        "name": "Shield Maiden",
+        "description": "Raise Bonewidow's shield to block incoming forward damage, reflecting it back at attackers. While active, bash enemies with a Maiden's Kiss."
+      },
+      {
+        "name": "Firing Line",
+        "description": "Sweep surrounding enemies into the line of fire and suspend them in air with a force beam."
+      },
+      {
+        "name": "Exalted Ironbride",
+        "description": "Summon a devastating exalted blade."
+      }
+    ]
+  },
+  {
+    "name": "Caliban",
+    "health": 270,
+    "shield": 550,
+    "armor": 290,
+    "power": 140,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Allies within Affinity range gain up to |PCT|% resistance to the types of damage they are currently taking.",
+    "abilities": [
+      {
+        "name": "Razor Gyre",
+        "description": "Dash forward in a spinning vortex of death. Struck enemies are inflicted with <DT_SENTIENT_COLOR>Tau Status Effect, making them more vulnerable to all other status effects. For each enemy hit, recover a portion of the energy cost, as well as health and shields. Enemies lifted by Sentient Wrath take increased damage."
+      },
+      {
+        "name": "Sentient Wrath",
+        "description": "Smash the ground sending out a radial wave of destruction. Those not killed by the initial blast are helplessly raised into the air, where they take amplified damage for a short time."
+      },
+      {
+        "name": "Lethal Progeny",
+        "description": "Cycle through Sentient unit types, then summon them to Caliban's side. Conculysts focus on raw melee damage. Ortholysts specialize in ranged attacks and inflict <DT_SENTIENT_COLOR>Tau Status Effect. Summulysts summon their own Choralysts and provide shield protection for the squad."
+      },
+      {
+        "name": "Fusion Strike",
+        "description": "Converge three streams of raw energy upon a single point, causing a massive explosion. The streams strip armor and shields, and each enemy struck detonates on stream convergence. Summoned Conculysts can wield their own mini Fusion Strikes. "
+      }
+    ]
+  },
+  {
+    "name": "Caliban Prime",
+    "health": 270,
+    "shield": 640,
+    "armor": 290,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "vazarin",
+      "madurai",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Allies within Affinity range gain up to |PCT|% resistance to the types of damage they are currently taking.",
+    "abilities": [
+      {
+        "name": "Razor Gyre",
+        "description": "Dash forward in a spinning vortex of death. Struck enemies are inflicted with <DT_SENTIENT_COLOR>Tau Status Effect, making them more vulnerable to all other status effects. For each enemy hit, recover a portion of the energy cost, as well as health and shields. Enemies lifted by Sentient Wrath take increased damage."
+      },
+      {
+        "name": "Sentient Wrath",
+        "description": "Smash the ground sending out a radial wave of destruction. Those not killed by the initial blast are helplessly raised into the air, where they take amplified damage for a short time."
+      },
+      {
+        "name": "Lethal Progeny",
+        "description": "Cycle through Sentient unit types, then summon them to Caliban's side. Conculysts focus on raw melee damage. Ortholysts specialize in ranged attacks and inflict <DT_SENTIENT_COLOR>Tau Status Effect. Summulysts summon their own Choralysts and provide shield protection for the squad."
+      },
+      {
+        "name": "Fusion Strike",
+        "description": "Converge three streams of raw energy upon a single point, causing a massive explosion. The streams strip armor and shields, and each enemy struck detonates on stream convergence. Summoned Conculysts can wield their own mini Fusion Strikes. "
+      }
+    ]
+  },
+  {
+    "name": "Chroma",
+    "health": 270,
+    "shield": 270,
+    "armor": 370,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Wings sprout for an additional jump and bullet jump.",
+    "abilities": [
+      {
+        "name": "Spectral Scream",
+        "description": "Exhale a deep breath of elemental destruction. Tap to cycle through elements, hold to cast. The chosen element applies to all of Chroma's abilities."
+      },
+      {
+        "name": "Elemental Ward",
+        "description": "Depending on Chroma's elemental alignment, an offensive area-of-effect is created. Chroma and its nearby allies are imbued with defensive energy."
+      },
+      {
+        "name": "Vex Armor",
+        "description": "Chroma fortifies squad Armor when his Shields are damaged or he kills an enemy with a melee weapon. He increases squad Weapon Damage when he loses Health or he kills an enemy with a ranged weapon, double the effect on weak point kills."
+      },
+      {
+        "name": "Effigy",
+        "description": "Chroma turns his pelt into a massive sentry that strengthens nearby allies and engulfs enemies in elemental attacks."
+      }
+    ]
+  },
+  {
+    "name": "Chroma Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 450,
+    "power": 200,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "madurai",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Wings sprout for an additional jump and bullet jump.",
+    "abilities": [
+      {
+        "name": "Spectral Scream",
+        "description": "Exhale a deep breath of elemental destruction. Tap to cycle through elements, hold to cast. The chosen element applies to all of Chroma's abilities."
+      },
+      {
+        "name": "Elemental Ward",
+        "description": "Depending on Chroma's elemental alignment, an offensive area-of-effect is created. Chroma and its nearby allies are imbued with defensive energy."
+      },
+      {
+        "name": "Vex Armor",
+        "description": "Chroma fortifies squad Armor when his Shields are damaged or he kills an enemy with a melee weapon. He increases squad Weapon Damage when he loses Health or he kills an enemy with a ranged weapon, double the effect on weak point kills."
+      },
+      {
+        "name": "Effigy",
+        "description": "Chroma turns his pelt into a massive sentry that strengthens nearby allies and engulfs enemies in elemental attacks."
+      }
+    ]
+  },
+  {
+    "name": "Citrine",
+    "health": 400,
+    "shield": 270,
+    "armor": 265,
+    "power": 130,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Citrine grants nearby allies |BASE| health regeneration per second. Pick up a Health Orb to increase regeneration by |HPS|, up to a maximum of |MAX|.",
+    "abilities": [
+      {
+        "name": "Fractured Blast",
+        "description": "Slash and stagger enemies with a crystal blast that inflicts <DT_SLASH_COLOR>Slash Status. Enemies afflicted with this Status Effect have an increased chance of dropping Health and Energy Orbs."
+      },
+      {
+        "name": "Preserving Shell",
+        "description": "Citrine guards herself and nearby allies with a crystalline shell that gradually decays. Kills and assists increase the defensive power of the shell."
+      },
+      {
+        "name": "Prismatic Gem",
+        "description": "Deploy a gem that shoots prismatic beams. The gem targets enemies that are taking weapon damage from Citrine and her allies. Its beams inflict Heat, Cold, Toxin, and Electricity Status Effects. Status Chance and Status Duration increase for nearby allies."
+      },
+      {
+        "name": "Crystallize",
+        "description": "Citrine summons crystal fractals. The fractals rush forward, seeking enemies. Enemies touched by the fractals are paralyzed by crystalline growths. Hit the growths to deal Critical Damage."
+      }
+    ]
+  },
+  {
+    "name": "Cyte-09",
+    "health": 225,
+    "shield": 135,
+    "armor": 150,
+    "power": 180,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Weak Point Kills increase Cyte-09's Weak Point Critical Chance by |INCREASE|% up to |CAP|% for the duration of the current mission.",
+    "abilities": [
+      {
+        "name": "Seek",
+        "description": "Plant an antenna that projects a forward wave scan. Detected enemies take increased Weak Point Damage, and become visible through walls. Weapons gain Punch through."
+      },
+      {
+        "name": "Resupply",
+        "description": "Throw two Elemental Ammo Packs that instantly refill the active weapon\u2019s magazine, while granting the weapon an additional instance of the selected Elemental Damage and Status Effect. Reload clears the effect. Sniper Rifles gain extra damage.\n\nHold the ability to select the Elemental Damage type."
+      },
+      {
+        "name": "Evade",
+        "description": "Jump backwards and become invisible for a short duration. Killing enemies on their Weak Points extends the duration and heals Cyte-09."
+      },
+      {
+        "name": "Neutralize",
+        "description": "Summon the Neutralizer, Cyte-09\u2019s exalted Sniper Rifle. Bullets ricochet off Weak Points to seek out other nearby Weak Points. Alt fire lobs a <DT_FREEZE_COLOR>Cold grenade that completely freezes enemies."
+      }
+    ]
+  },
+  {
+    "name": "Dagath",
+    "health": 566,
+    "shield": 150,
+    "armor": 125,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "zenurik",
+    "passiveDescription": "There is a |PERCENT|% chance that Energy and Health Orbs will be |ENERGY|% more effective on Dagath.",
+    "abilities": [
+      {
+        "name": "Wyrd Scythes",
+        "description": "Wyrd Scythes surround Dagath and seek out nearby enemies. Those struck are slowed and suffer <DT_VIRAL_COLOR>Viral Damage with a guaranteed Status Effect. The scythes also spread Doom and extend its duration."
+      },
+      {
+        "name": "Doom",
+        "description": "Condemn nearby enemies to their doom. A portion of the damage Dagath deals is revisited upon them by a Wyrd Scythe. They also suffer <DT_VIRAL_COLOR>Viral Damage."
+      },
+      {
+        "name": "Grave Spirit",
+        "description": "Supercharge Dagath's weapons with extra Critical Damage. The effects are doubled on Doomed enemies. Escape fatal blows by briefly assuming a spectral form."
+      },
+      {
+        "name": "Rakhali's Cavalry",
+        "description": "Phantom Kaithes charge forth, inflicting <DT_VIRAL_COLOR>Viral Damage upon all in their path. Their attack strips the defenses of Doomed enemies."
+      }
+    ]
+  },
+  {
+    "name": "Dante",
+    "health": 300,
+    "shield": 150,
+    "armor": 145,
+    "power": 200,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "aura",
+    "passiveDescription": "Noctua scans targets, recording information for your Codex. Status Chance increases by |CHANCE|% on fully scanned targets.",
+    "abilities": [
+      {
+        "name": "Noctua",
+        "description": "Open Noctua, Dante's Exalted Tome, and unleash a tale of woe upon his enemies."
+      },
+      {
+        "name": "Light Verse",
+        "description": "Dante's vitalizing composition grants him and his allies Overguard and restores their Health."
+      },
+      {
+        "name": "Dark Verse",
+        "description": "Dante's composition draws blood from nearby enemies, inflicting <DT_SLASH_COLOR>Slash Damage upon them."
+      },
+      {
+        "name": "Final Verse",
+        "description": "Dante must compose two other Verses before his Final Verse.\n\nTRIUMPH: Two Light Verses cast in succession invigorate allies with a buff that increases Health and grants Overguard. Kills and assists briefly regenerate Overguard.<br>Dante must compose two other Verses before his Final Verse.\n\nTRAGEDY: Two Dark Verses cast in succession attack enemies. Damage Over Time from <DT_SLASH_COLOR>Slash, <DT_FIRE_COLOR>Heat and <DT_POISON_COLOR>Toxin Status Effects accumulates in a single blast.<br>Dante must compose two other Verses before his Final Verse.\n\nWORDWARDEN: A Light Verse followed by a Dark Verse supports allies with copies of Noctua. Noctua copies synchronize their attacks with their designated ally\u2019s attacks.<br>Dante must compose two other Verses before his Final Verse.\n\nPAGEFLIGHT: A Dark Verse followed by a Light Verse summons Paragrimms that swoop at enemies, making them vulnerable to Status Chance and Status Damage, as well as drawing enemy attacks away from allies."
+      }
+    ]
+  },
+  {
+    "name": "Ember",
+    "health": 270,
+    "shield": 270,
+    "armor": 135,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "naramon",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Receive |STRENGTH|% Ability Strength for every enemy within <AFFINITY_SHARE>Affinity Range affected by <DT_FIRE_COLOR>Heat.",
+    "abilities": [
+      {
+        "name": "Fireball",
+        "description": "Release a fiery projectile that ignites enemies on contact."
+      },
+      {
+        "name": "Immolation",
+        "description": "Protect Ember with flame armor that burns stronger over time, consuming energy once its meter is at full strength. Cast again to extinguish the flame."
+      },
+      {
+        "name": "Fire Blast",
+        "description": "Slam the ground to create a wave of incinerating plasma that knocks back enemies and strips their armor."
+      },
+      {
+        "name": "Inferno",
+        "description": "Command a flaming comet to crash down in front of Ember, engulfing enemies with a fire that can spread through their ranks."
+      }
+    ]
+  },
+  {
+    "name": "Ember Prime",
+    "health": 270,
+    "shield": 365,
+    "armor": 160,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Receive |STRENGTH|% Ability Strength for every enemy within <AFFINITY_SHARE>Affinity Range affected by <DT_FIRE_COLOR>Heat.",
+    "abilities": [
+      {
+        "name": "Fireball",
+        "description": "Release a fiery projectile that ignites enemies on contact."
+      },
+      {
+        "name": "Immolation",
+        "description": "Protect Ember with flame armor that burns stronger over time, consuming energy once its meter is at full strength. Cast again to extinguish the flame."
+      },
+      {
+        "name": "Fire Blast",
+        "description": "Slam the ground to create a wave of incinerating plasma that knocks back enemies and strips their armor."
+      },
+      {
+        "name": "Inferno",
+        "description": "Command a flaming comet to crash down in front of Ember, engulfing enemies with a fire that can spread through their ranks."
+      }
+    ]
+  },
+  {
+    "name": "Equinox",
+    "health": 270,
+    "shield": 270,
+    "armor": 135,
+    "power": 175,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "|PERCENT|% of Health Orbs are converted into Energy, and |PERCENT|% of Energy Orbs are converted into Health.",
+    "abilities": [
+      {
+        "name": "Metamorphosis",
+        "description": "Switch forms, temporarily gaining bonus Shields and Armor in Night-Form, or bonus Damage and Speed in Day-Form."
+      },
+      {
+        "name": "Rest & Rage",
+        "description": "In Night-Form, targets are put to sleep. In Day-Form, targets become more vulnerable to damage."
+      },
+      {
+        "name": "Pacify & Provoke",
+        "description": "In Night-Form, reduces damage inflicted by nearby enemies. In Day-Form, increases Ability Strength of nearby allies."
+      },
+      {
+        "name": "Mend & Maim",
+        "description": "In Night-Form, allies' Shields are replenished with each nearby enemy killed. In Day-Form, enemies are inflicted with <DT_SLASH_COLOR>Slash Status Effect. Deactivate while in Night-Form to restore Health and Shields for Equinox and allies. Deactivate while in Day-Form to cast a wave of slashing force."
+      }
+    ]
+  },
+  {
+    "name": "Equinox Prime",
+    "health": 365,
+    "shield": 270,
+    "armor": 160,
+    "power": 200,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "vazarin",
+      "vazarin",
+      "madurai",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "|PERCENT|% of Health Orbs are converted into Energy, and |PERCENT|% of Energy Orbs are converted into Health.",
+    "abilities": [
+      {
+        "name": "Metamorphosis",
+        "description": "Switch forms, temporarily gaining bonus Shields and Armor in Night-Form, or bonus Damage and Speed in Day-Form."
+      },
+      {
+        "name": "Rest & Rage",
+        "description": "In Night-Form, targets are put to sleep. In Day-Form, targets become more vulnerable to damage."
+      },
+      {
+        "name": "Pacify & Provoke",
+        "description": "In Night-Form, reduces damage inflicted by nearby enemies. In Day-Form, increases Ability Strength of nearby allies."
+      },
+      {
+        "name": "Mend & Maim",
+        "description": "In Night-Form, allies' Shields are replenished with each nearby enemy killed. In Day-Form, enemies are inflicted with <DT_SLASH_COLOR>Slash Status Effect. Deactivate while in Night-Form to restore Health and Shields for Equinox and allies. Deactivate while in Day-Form to cast a wave of slashing force."
+      }
+    ]
+  },
+  {
+    "name": "Excalibur",
+    "health": 270,
+    "shield": 270,
+    "armor": 240,
+    "power": 100,
+    "sprintSpeed": 1,
+    "polarities": [
+      "vazarin",
+      "madurai"
+    ],
+    "aura": null,
+    "passiveDescription": "Excalibur deals |DAMAGE|% increased damage and attacks |SPEED|% faster when wielding swords.",
+    "abilities": [
+      {
+        "name": "Slash Dash",
+        "description": "Slash and dash through enemies alongside a radial specter. The powerful Exalted Blade\u2019s slashes inflict <DT_SLASH_COLOR>Slash Status."
+      },
+      {
+        "name": "Radial Blind",
+        "description": "Emit a bright flash of light, blinding all nearby enemies."
+      },
+      {
+        "name": "Radial Javelin",
+        "description": "Radial javelins impale nearby enemies, inflicting <DT_SLASH_COLOR>Slash Status."
+      },
+      {
+        "name": "Exalted Blade",
+        "description": "Summon a sword of pure light and immense power."
+      }
+    ]
+  },
+  {
+    "name": "Excalibur Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 315,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [
+      "vazarin",
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Excalibur Prime deals |DAMAGE|% increased damage and attacks |SPEED|% faster when wielding swords.",
+    "abilities": [
+      {
+        "name": "Slash Dash",
+        "description": "Slash and dash through enemies alongside a radial specter. The powerful Exalted Blade\u2019s slashes inflict <DT_SLASH_COLOR>Slash Status."
+      },
+      {
+        "name": "Radial Blind",
+        "description": "Emit a bright flash of light, blinding all nearby enemies."
+      },
+      {
+        "name": "Radial Javelin",
+        "description": "Radial javelins impale nearby enemies, inflicting <DT_SLASH_COLOR>Slash Status."
+      },
+      {
+        "name": "Exalted Blade",
+        "description": "Summon a sword of pure light and immense power."
+      }
+    ]
+  },
+  {
+    "name": "Excalibur Umbra",
+    "health": 270,
+    "shield": 270,
+    "armor": 315,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "umbra",
+      "umbra",
+      "umbra"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Umbra exhibits sentience in combat without Transference control. Attacks |SPEED|% faster and deals |DAMAGE|% more damage while wielding swords.",
+    "abilities": [
+      {
+        "name": "Slash Dash",
+        "description": "Slash and dash through enemies alongside a radial specter. The powerful Exalted Blade\u2019s slashes inflict <DT_SLASH_COLOR>Slash Status."
+      },
+      {
+        "name": "Radial Howl",
+        "description": "Let out ferocious howl that stuns nearby enemies and causes Sentients to shed any built up resistances."
+      },
+      {
+        "name": "Radial Javelin",
+        "description": "Radial javelins impale nearby enemies, inflicting <DT_SLASH_COLOR>Slash Status."
+      },
+      {
+        "name": "Exalted Blade",
+        "description": "Summon a sword of pure light and immense power."
+      }
+    ]
+  },
+  {
+    "name": "Follie",
+    "health": 485,
+    "shield": 225,
+    "armor": 325,
+    "power": 175,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "INKBLOT: Follie's abilities coat enemies in ink that slows their movement by |SLOW|% for |DURATION|s. Afflicted enemies have a |CHANCE|% chance to drop Health and Energy Orbs.",
+    "abilities": [
+      {
+        "name": "Forced Perspective",
+        "description": "Drop through an inky frame and emerge invulnerable at the aimed location in a splash of ink that inflicts Inkblot on nearby enemies."
+      },
+      {
+        "name": "Shadowgraph",
+        "description": "Bring shadowgraphs from Follie's sketchbook to life as items that can be used for tactical advantage. Shadowgraphs splash Inkblot onto nearby enemies when created.\n\nHOLD to open the Shadowgraph gear wheel."
+      },
+      {
+        "name": "Self Portrait",
+        "description": "Draw an ink effigy to absorb the damage dealt to Follie and allies. Below, a pool of ink spreads Inkblot. Kill enemies inside the pool to grow Follie's effigy and its ink puddle."
+      },
+      {
+        "name": "Plein Air",
+        "description": "Tie nearby enemies to floating balloons that douse them with Inkblot. Pop the balloons to send them crashing to the ground, splashing damage on nearby enemies."
+      }
+    ]
+  },
+  {
+    "name": "Frost",
+    "health": 270,
+    "shield": 455,
+    "armor": 315,
+    "power": 100,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Cold Status Effects from Frost's Abilities last |DURATION|% longer. Frost gains |ARMOR| Armor for each enemy afflicted with <DT_FREEZE_COLOR>Cold within <AFFINITY_SHARE>Affinity Range.",
+    "abilities": [
+      {
+        "name": "Freeze",
+        "description": "A frigid energy blast that freezes targets in their tracks."
+      },
+      {
+        "name": "Ice Wave",
+        "description": "Sends a wave of razor sharp, crystalized ice toward an enemy, dealing heavy damage."
+      },
+      {
+        "name": "Snow Globe",
+        "description": "Frost deep freezes any vapor and moisture in the area, creating a protective sphere with brief invulnerability to boost its strength."
+      },
+      {
+        "name": "Avalanche",
+        "description": "Summons a treacherous landslide of ice that instantly freezes and shatters all enemies in its radius."
+      }
+    ]
+  },
+  {
+    "name": "Frost Prime",
+    "health": 270,
+    "shield": 550,
+    "armor": 315,
+    "power": 100,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "vazarin"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Cold Status Effects from Frost's Abilities last |DURATION|% longer. Frost gains |ARMOR| Armor for each enemy afflicted with <DT_FREEZE_COLOR>Cold within <AFFINITY_SHARE>Affinity Range.",
+    "abilities": [
+      {
+        "name": "Freeze",
+        "description": "A frigid energy blast that freezes targets in their tracks."
+      },
+      {
+        "name": "Ice Wave",
+        "description": "Sends a wave of razor sharp, crystalized ice toward an enemy, dealing heavy damage."
+      },
+      {
+        "name": "Snow Globe",
+        "description": "Frost deep freezes any vapor and moisture in the area, creating a protective sphere with brief invulnerability to boost its strength."
+      },
+      {
+        "name": "Avalanche",
+        "description": "Summons a treacherous landslide of ice that instantly freezes and shatters all enemies in its radius."
+      }
+    ]
+  },
+  {
+    "name": "Gara",
+    "health": 270,
+    "shield": 270,
+    "armor": 160,
+    "power": 175,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "madurai",
+      "madurai"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "A chance to create a radial blind lasting |DURATION|s when Gara casts Abilities.",
+    "abilities": [
+      {
+        "name": "Shattered Lash",
+        "description": "Lash out with stream of shattered glass, or hold for an arcing strike. Stats are boosted by the equipped mods on Shattered Lash."
+      },
+      {
+        "name": "Splinter Storm",
+        "description": "Gara's armor splinters into a maelstrom of shattered glass. Allies who contact the cloud are fortified against damage."
+      },
+      {
+        "name": "Spectrorage",
+        "description": "Trap enemies in a carousel of mirrors, forcing them to attack visions of their true selves. Destroyed mirrors damage their attackers, as does the collapse of the carousel."
+      },
+      {
+        "name": "Mass Vitrify",
+        "description": "Create an expanding ring of molten glass that slowly crystallizes enemies who enter. When the expansion is complete, the ring hardens to block weapons fire. The ring draws extra strength from the health and shields of crystallized enemies. Use Shattered Lash to smash the ring and send razor-sharp glass flying."
+      }
+    ]
+  },
+  {
+    "name": "Gara Prime",
+    "health": 345,
+    "shield": 270,
+    "armor": 200,
+    "power": 175,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "madurai",
+      "madurai",
+      "naramon"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "A chance to create a radial blind lasting |DURATION|s when Gara casts Abilities.",
+    "abilities": [
+      {
+        "name": "Shattered Lash",
+        "description": "Lash out with stream of shattered glass, or hold for an arcing strike. Stats are boosted by the equipped mods on Shattered Lash."
+      },
+      {
+        "name": "Splinter Storm",
+        "description": "Gara's armor splinters into a maelstrom of shattered glass. Allies who contact the cloud are fortified against damage."
+      },
+      {
+        "name": "Spectrorage",
+        "description": "Trap enemies in a carousel of mirrors, forcing them to attack visions of their true selves. Destroyed mirrors damage their attackers, as does the collapse of the carousel."
+      },
+      {
+        "name": "Mass Vitrify",
+        "description": "Create an expanding ring of molten glass that slowly crystallizes enemies who enter. When the expansion is complete, the ring hardens to block weapons fire. The ring draws extra strength from the health and shields of crystallized enemies. Use Shattered Lash to smash the ring and send razor-sharp glass flying."
+      }
+    ]
+  },
+  {
+    "name": "Garuda",
+    "health": 270,
+    "shield": 270,
+    "armor": 315,
+    "power": 140,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Garuda's damage temporarily increases with each enemy she kills, to a maximum of |DAMAGE|%. \nSlashes with her talons if no melee weapon is equipped.",
+    "abilities": [
+      {
+        "name": "Dread Mirror",
+        "description": "Rip the life force from an enemy and use it as a shield that captures damage, this kills significantly weakened enemies instantly. Charge to channel the captured damage into an explosive projectile."
+      },
+      {
+        "name": "Blood Altar",
+        "description": "Impale an enemy on an altar of talons and siphon health for Garuda and her allies."
+      },
+      {
+        "name": "Bloodletting",
+        "description": "Garuda sacrifices her health to generate energy and clear Status Effects."
+      },
+      {
+        "name": "Seeking Talons",
+        "description": "Charge to expand the targeting area, release to send Garuda's talons careening toward each target in area. Surviving enemies are prone to <DT_SLASH_COLOR>Slash Status."
+      }
+    ]
+  },
+  {
+    "name": "Garuda Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 420,
+    "power": 220,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Garuda's damage temporarily increases with each enemy she kills, to a maximum of |DAMAGE|%. \nSlashes with her talons if no melee weapon is equipped.",
+    "abilities": [
+      {
+        "name": "Dread Mirror",
+        "description": "Rip the life force from an enemy and use it as a shield that captures damage, this kills significantly weakened enemies instantly. Charge to channel the captured damage into an explosive projectile."
+      },
+      {
+        "name": "Blood Altar",
+        "description": "Impale an enemy on an altar of talons and siphon health for Garuda and her allies."
+      },
+      {
+        "name": "Bloodletting",
+        "description": "Garuda sacrifices her health to generate energy and clear Status Effects."
+      },
+      {
+        "name": "Seeking Talons",
+        "description": "Charge to expand the targeting area, release to send Garuda's talons careening toward each target in area. Surviving enemies are prone to <DT_SLASH_COLOR>Slash Status."
+      }
+    ]
+  },
+  {
+    "name": "Gauss",
+    "health": 270,
+    "shield": 455,
+    "armor": 185,
+    "power": 175,
+    "sprintSpeed": 1.4,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Moving generates an electrical current that fills Gauss' battery. Shields recharge up to |SPEED|% faster while the Recharge Delay is up to |DELAY|% shorter, based on the battery level.",
+    "abilities": [
+      {
+        "name": "Mach Rush",
+        "description": "Burst into a hyper-sprint bowling over enemies and charging the battery. Crashing into solid objects generates a powerful shockwave. Hold to rush continuously."
+      },
+      {
+        "name": "Kinetic Plating",
+        "description": "Generate armor plating that converts a portion of absorbed Kinetic Damage (Physical, <DT_FIRE_COLOR>Heat, <DT_FREEZE_COLOR>Cold, and <DT_EXPLOSION_COLOR>Blast) into Energy. Also protects Gauss from being staggered or knocked down. Damage Resistance is relative to the battery level."
+      },
+      {
+        "name": "Thermal Sunder",
+        "description": "Siphon kinetic energy from the area, charging the battery and inflicting <DT_FREEZE_COLOR>Cold Status on nearby enemies. Hold reverses the process, draining the battery and inflicting <DT_FIRE_COLOR>Heat Status on nearby enemies."
+      },
+      {
+        "name": "Redline",
+        "description": "Push Gauss' battery beyond the redline, supercharging his Abilities and setting Fire Rate, Attack Speed, Reload Speed, and Casting Speed into overdrive. When past the redline, bolts of arcing electricity dance periodically from Gauss, exploding en masse when the ability is deactivated."
+      }
+    ]
+  },
+  {
+    "name": "Gauss Prime",
+    "health": 270,
+    "shield": 550,
+    "armor": 185,
+    "power": 175,
+    "sprintSpeed": 1.5,
+    "polarities": [
+      "madurai",
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Moving generates an electrical current that fills Gauss' battery. Shields recharge up to |SPEED|% faster while the Recharge Delay is up to |DELAY|% shorter, based on the battery level.",
+    "abilities": [
+      {
+        "name": "Mach Rush",
+        "description": "Burst into a hyper-sprint bowling over enemies and charging the battery. Crashing into solid objects generates a powerful shockwave. Hold to rush continuously."
+      },
+      {
+        "name": "Kinetic Plating",
+        "description": "Generate armor plating that converts a portion of absorbed Kinetic Damage (Physical, <DT_FIRE_COLOR>Heat, <DT_FREEZE_COLOR>Cold, and <DT_EXPLOSION_COLOR>Blast) into Energy. Also protects Gauss from being staggered or knocked down. Damage Resistance is relative to the battery level."
+      },
+      {
+        "name": "Thermal Sunder",
+        "description": "Siphon kinetic energy from the area, charging the battery and inflicting <DT_FREEZE_COLOR>Cold Status on nearby enemies. Hold reverses the process, draining the battery and inflicting <DT_FIRE_COLOR>Heat Status on nearby enemies."
+      },
+      {
+        "name": "Redline",
+        "description": "Push Gauss' battery beyond the redline, supercharging his Abilities and setting Fire Rate, Attack Speed, Reload Speed, and Casting Speed into overdrive. When past the redline, bolts of arcing electricity dance periodically from Gauss, exploding en masse when the ability is deactivated."
+      }
+    ]
+  },
+  {
+    "name": "Grendel",
+    "health": 1095,
+    "shield": 95,
+    "armor": 370,
+    "power": 175,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Each enemy consumed grants |ARMOUR| bonus armor.",
+    "abilities": [
+      {
+        "name": "Feast",
+        "description": "Swallow enemies whole and store them in Grendel's gut. Hold to vomit out stored enemies, covering them in toxic bile."
+      },
+      {
+        "name": "Nourish",
+        "description": "Regenerate health as Grendel absorbs nourishment from enemies in his gut. While he digests, enemies that attack or are attacked by Grendel suffer <DT_VIRAL_COLOR>Viral Damage and energy sources provide more energy. These buffs extend to squad mates."
+      },
+      {
+        "name": "Pulverize",
+        "description": "Grendel curls into a ball. He heals over time as he rolls, knocking over anyone in his path. Jumping slams Grendel into the ground and generates a damaging shockwave."
+      },
+      {
+        "name": "Regurgitate",
+        "description": "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile. Nearby enemies are slowed and have their armor dissolved by the bile."
+      }
+    ]
+  },
+  {
+    "name": "Grendel Prime",
+    "health": 1095,
+    "shield": 95,
+    "armor": 400,
+    "power": 200,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Each enemy consumed grants |ARMOUR| bonus armor.",
+    "abilities": [
+      {
+        "name": "Feast",
+        "description": "Swallow enemies whole and store them in Grendel's gut. Hold to vomit out stored enemies, covering them in toxic bile."
+      },
+      {
+        "name": "Nourish",
+        "description": "Regenerate health as Grendel absorbs nourishment from enemies in his gut. While he digests, enemies that attack or are attacked by Grendel suffer <DT_VIRAL_COLOR>Viral Damage and energy sources provide more energy. These buffs extend to squad mates."
+      },
+      {
+        "name": "Pulverize",
+        "description": "Grendel curls into a ball. He heals over time as he rolls, knocking over anyone in his path. Jumping slams Grendel into the ground and generates a damaging shockwave."
+      },
+      {
+        "name": "Regurgitate",
+        "description": "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile. Nearby enemies are slowed and have their armor dissolved by the bile."
+      }
+    ]
+  },
+  {
+    "name": "Gyre",
+    "health": 270,
+    "shield": 550,
+    "armor": 105,
+    "power": 190,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Gyre's abilities have a 10% chance to deal critical damage for each Electrical status that affects the enemy.",
+    "abilities": [
+      {
+        "name": "Arcsphere",
+        "description": "Launch a Gyratory Sphere that will deal high damage on impact and periodically deal electrical shocks to nearby enemies. Hit multiple enemies at once with the initial launch to enhance damage."
+      },
+      {
+        "name": "Coil Horizon",
+        "description": "Throw forward a Gyratory Sphere that will implode after a few seconds or can be manually triggered."
+      },
+      {
+        "name": "Cathode Grace",
+        "description": "Gain a brief burst of increased Critical Chance and Energy Regen, with each kill extending duration of Cathode Grace. Casting is on a cooldown. "
+      },
+      {
+        "name": "Rotorswell",
+        "description": "Gyre\u2019s mechanisms spin at incredible speeds, generating an Electric Field that shocks nearby enemies. When Gyre gets a critical hit, a large electrical discharge will chain from the enemy that was hit to nearby enemies."
+      }
+    ]
+  },
+  {
+    "name": "Gyre Prime",
+    "health": 345,
+    "shield": 640,
+    "armor": 105,
+    "power": 190,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Gyre's abilities have a 10% chance to deal critical damage for each Electrical status that affects the enemy.",
+    "abilities": [
+      {
+        "name": "Arcsphere",
+        "description": "Launch a Gyratory Sphere that will deal high damage on impact and periodically deal electrical shocks to nearby enemies. Hit multiple enemies at once with the initial launch to enhance damage."
+      },
+      {
+        "name": "Coil Horizon",
+        "description": "Throw forward a Gyratory Sphere that will implode after a few seconds or can be manually triggered."
+      },
+      {
+        "name": "Cathode Grace",
+        "description": "Gain a brief burst of increased Critical Chance and Energy Regen, with each kill extending duration of Cathode Grace. Casting is on a cooldown. "
+      },
+      {
+        "name": "Rotorswell",
+        "description": "Gyre\u2019s mechanisms spin at incredible speeds, generating an Electric Field that shocks nearby enemies. When Gyre gets a critical hit, a large electrical discharge will chain from the enemy that was hit to nearby enemies."
+      }
+    ]
+  },
+  {
+    "name": "Harrow",
+    "health": 270,
+    "shield": 455,
+    "armor": 185,
+    "power": 100,
+    "sprintSpeed": 1,
+    "polarities": [
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Overshield capacity doubled.\nStart missions at maximum energy.",
+    "abilities": [
+      {
+        "name": "Condemn",
+        "description": "Cast a wave of energy that chains them where they stand. Each enemy held reinforces Harrow's shields."
+      },
+      {
+        "name": "Penance",
+        "description": "Sacrifice Shields to boost Reload Speed, and Fire Rate while converting damage inflicted on enemies into health for Harrow and nearby allies."
+      },
+      {
+        "name": "Thurible",
+        "description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Headshots produce extra energy."
+      },
+      {
+        "name": "Covenant",
+        "description": "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Headshots are amplified even further."
+      }
+    ]
+  },
+  {
+    "name": "Harrow Prime",
+    "health": 270,
+    "shield": 640,
+    "armor": 185,
+    "power": 140,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Overshield capacity doubled.\nStart missions at maximum energy.",
+    "abilities": [
+      {
+        "name": "Condemn",
+        "description": "Cast a wave of energy that chains them where they stand. Each enemy held reinforces Harrow's shields."
+      },
+      {
+        "name": "Penance",
+        "description": "Sacrifice Shields to boost Reload Speed, and Fire Rate while converting damage inflicted on enemies into health for Harrow and nearby allies."
+      },
+      {
+        "name": "Thurible",
+        "description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Headshots produce extra energy."
+      },
+      {
+        "name": "Covenant",
+        "description": "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Headshots are amplified even further."
+      }
+    ]
+  },
+  {
+    "name": "Helminth",
+    "health": 0,
+    "shield": 0,
+    "armor": 0,
+    "power": 0,
+    "sprintSpeed": null,
+    "polarities": [],
+    "aura": null,
+    "passiveDescription": null,
+    "abilities": [
+      {
+        "name": "Energized Munitions",
+        "description": "Increase the efficiency of your ammo consumption."
+      },
+      {
+        "name": "Master's Summons",
+        "description": "Heal your companion and call it to your side."
+      },
+      {
+        "name": "Voracious Metastasis",
+        "description": "Consume Energy to heal yourself and grant matching Energy to each ally."
+      },
+      {
+        "name": "Perspicacity",
+        "description": "Automatically succeed at your next hack attempt."
+      },
+      {
+        "name": "Sickening Pulse",
+        "description": "Emit a pulse that adds stacks to Status Effects already afflicting enemies. The damage of <DT_SLASH_COLOR>Slash, <DT_FIRE_COLOR>Heat, and <DT_POISON_COLOR>Toxin effects, excluding those created by Sickening Pulse itself, are added together to create a new instance of the Effect with a refreshed timer"
+      },
+      {
+        "name": "Hideous Resistance",
+        "description": "Grant yourself immunity to Status effects."
+      },
+      {
+        "name": "Parasitic Armor",
+        "description": "Sacrifice Shields to reinforce Armor for a period of time."
+      },
+      {
+        "name": "Rebuild Shields",
+        "description": "Instantly restore your shields."
+      },
+      {
+        "name": "Infested Mobility",
+        "description": "Increase your parkour velocity."
+      },
+      {
+        "name": "Expedite Suffering",
+        "description": "Condense all <DT_SLASH_COLOR>Slash and <DT_POISON_COLOR>Toxin Status Effects into a single damage instance."
+      },
+      {
+        "name": "Empower",
+        "description": "Increase the strength of your next ability use."
+      },
+      {
+        "name": "Marked For Death",
+        "description": "Stun an enemy; a portion of the next damage you deal to it will be dealt to all enemies around it."
+      },
+      {
+        "name": "Golden Instinct",
+        "description": "Send out a short-lived Void Spark that is drawn toward the nearest Medallion, Ayatan Sculpture, rare crate, unscanned Kuria or unscanned Fragment."
+      }
+    ]
+  },
+  {
+    "name": "Hildryn",
+    "health": 180,
+    "shield": 1280,
+    "armor": 315,
+    "power": 0,
+    "sprintSpeed": 1,
+    "polarities": [
+      "vazarin",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Hildryn's full Shield Gate is high. After her Shields are depleted, she is invulnerable to damage up to 3.5s.",
+    "abilities": [
+      {
+        "name": "Balefire",
+        "description": "Charge and launch devastating bolts of electricity."
+      },
+      {
+        "name": "Pillage",
+        "description": "Pillage a percentage of Shields and Armor of nearby enemies to replenish Hildryn's own Shields and Overshields. Also removes Status Effects from Hildryn and her allies."
+      },
+      {
+        "name": "Haven",
+        "description": "Create a shield aura around allies. Enemies that approach Hildryn will take <DT_RADIATION_COLOR>Radiation Damage."
+      },
+      {
+        "name": "Aegis Storm",
+        "description": "Take the skies and rain Balefire rockets down on the enemy. Nearby enemies are blasted into the air where they will create an Energy Orb every few seconds. When shields run out the enemies are smashed into the ground."
+      }
+    ]
+  },
+  {
+    "name": "Hildryn Prime",
+    "health": 270,
+    "shield": 1380,
+    "armor": 315,
+    "power": 0,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "vazarin",
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Hildryn's full Shield Gate is high. After her Shields are depleted, she is invulnerable to damage up to 3.5s.",
+    "abilities": [
+      {
+        "name": "Balefire",
+        "description": "Charge and launch devastating bolts of electricity."
+      },
+      {
+        "name": "Pillage",
+        "description": "Pillage a percentage of Shields and Armor of nearby enemies to replenish Hildryn's own Shields and Overshields. Also removes Status Effects from Hildryn and her allies."
+      },
+      {
+        "name": "Haven",
+        "description": "Create a shield aura around allies. Enemies that approach Hildryn will take <DT_RADIATION_COLOR>Radiation Damage."
+      },
+      {
+        "name": "Aegis Storm",
+        "description": "Take the skies and rain Balefire rockets down on the enemy. Nearby enemies are blasted into the air where they will create an Energy Orb every few seconds. When shields run out the enemies are smashed into the ground."
+      }
+    ]
+  },
+  {
+    "name": "Hydroid",
+    "health": 270,
+    "shield": 365,
+    "armor": 240,
+    "power": 140,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Enemies damaged by Hydroid are more vulnerable to <DT_CORROSIVE_COLOR>Corrosive Status, with initial Status reducing Armor by |PCT|%.",
+    "abilities": [
+      {
+        "name": "Tempest Barrage",
+        "description": "Summon a tempest to rain down upon a target area."
+      },
+      {
+        "name": "Tidal Surge",
+        "description": "Crash through enemies in a ferocious wall of water."
+      },
+      {
+        "name": "Plunder",
+        "description": "Plunder Armor from nearby enemies and increase <DT_CORROSIVE_COLOR>Corrosive Damage on your Abilities and weapons. Enemies affected by <DT_CORROSIVE_COLOR>Corrosive Status offer a greater increase."
+      },
+      {
+        "name": "Tentacle Swarm",
+        "description": "Summon a creature from the depths. Its watery tentacles emerge from nearby surfaces to wreak havoc."
+      }
+    ]
+  },
+  {
+    "name": "Hydroid Prime",
+    "health": 270,
+    "shield": 550,
+    "armor": 290,
+    "power": 175,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "madurai",
+      "vazarin",
+      "naramon",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Enemies damaged by Hydroid are more vulnerable to <DT_CORROSIVE_COLOR>Corrosive Status, with initial Status reducing Armor by |PCT|%.",
+    "abilities": [
+      {
+        "name": "Tempest Barrage",
+        "description": "Summon a tempest to rain down upon a target area."
+      },
+      {
+        "name": "Tidal Surge",
+        "description": "Crash through enemies in a ferocious wall of water."
+      },
+      {
+        "name": "Plunder",
+        "description": "Plunder Armor from nearby enemies and increase <DT_CORROSIVE_COLOR>Corrosive Damage on your Abilities and weapons. Enemies affected by <DT_CORROSIVE_COLOR>Corrosive Status offer a greater increase."
+      },
+      {
+        "name": "Tentacle Swarm",
+        "description": "Summon a creature from the depths. Its watery tentacles emerge from nearby surfaces to wreak havoc."
+      }
+    ]
+  },
+  {
+    "name": "Inaros",
+    "health": 2110,
+    "shield": 0,
+    "armor": 240,
+    "power": 100,
+    "sprintSpeed": 1,
+    "polarities": [
+      "vazarin",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "When Inaros takes lethal damage, he entombs himself in a sarcophagus and incarnates as sand to attack enemies, draining their lifeforce to revive himself.",
+    "abilities": [
+      {
+        "name": "Desiccation",
+        "description": "Blast enemies with a wave of cursed sand that blinds them and steals their health."
+      },
+      {
+        "name": "Sandstorm",
+        "description": "Become a sandstorm. Inaros devours enemies pulled into his whirlwind, healing himself."
+      },
+      {
+        "name": "Scarab Shell",
+        "description": "Activate to form Armor by draining Inaros' Health. Activate again to stop the formation early. The protective layer reduces incoming Damage and absorbs Status Effects."
+      },
+      {
+        "name": "Scarab Swarm",
+        "description": "Summon a Scarab Swarm to attack enemies with guaranteed <DT_CORROSIVE_COLOR>Corrosive Status. Damage scales with Inaros' Health. Enemies killed while immersed in the swarm summon a Swarm Kavat that fights alongside Inaros and guides the scarabs to other enemies."
+      }
+    ]
+  },
+  {
+    "name": "Inaros Prime",
+    "health": 2215,
+    "shield": 0,
+    "armor": 240,
+    "power": 140,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "madurai",
+      "vazarin",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "When Inaros takes lethal damage, he entombs himself in a sarcophagus and incarnates as sand to attack enemies, draining their lifeforce to revive himself.",
+    "abilities": [
+      {
+        "name": "Desiccation",
+        "description": "Blast enemies with a wave of cursed sand that blinds them and steals their health."
+      },
+      {
+        "name": "Sandstorm",
+        "description": "Become a sandstorm. Inaros devours enemies pulled into his whirlwind, healing himself."
+      },
+      {
+        "name": "Scarab Shell",
+        "description": "Activate to form Armor by draining Inaros' Health. Activate again to stop the formation early. The protective layer reduces incoming Damage and absorbs Status Effects."
+      },
+      {
+        "name": "Scarab Swarm",
+        "description": "Summon a Scarab Swarm to attack enemies with guaranteed <DT_CORROSIVE_COLOR>Corrosive Status. Damage scales with Inaros' Health. Enemies killed while immersed in the swarm summon a Swarm Kavat that fights alongside Inaros and guides the scarabs to other enemies."
+      }
+    ]
+  },
+  {
+    "name": "Ivara",
+    "health": 180,
+    "shield": 270,
+    "armor": 105,
+    "power": 215,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Senses nearby enemies within |RADIUS|m.",
+    "abilities": [
+      {
+        "name": "Quiver",
+        "description": "Cycle through and shoot one of four tactical arrows. Cloak creates a stationary bubble that cloaks Ivara and allies. Dashwire creates a traversable zipline. Noise emits a high-pitched sound that attracts enemies to it. Sleep temporarily puts nearby enemies into a deep slumber."
+      },
+      {
+        "name": "Navigator",
+        "description": "Assume control of any projectile launched by Ivara and guide it to the target."
+      },
+      {
+        "name": "Prowl",
+        "description": "Become invisible and steal loot from unsuspecting enemies or take out prey with deadly headshots."
+      },
+      {
+        "name": "Artemis Bow",
+        "description": "Summon a mighty bow and unleash a volley of devastating arrows."
+      }
+    ]
+  },
+  {
+    "name": "Ivara Prime",
+    "health": 180,
+    "shield": 455,
+    "armor": 135,
+    "power": 250,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "madurai",
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Senses nearby enemies within |RADIUS|m.",
+    "abilities": [
+      {
+        "name": "Quiver",
+        "description": "Cycle through and shoot one of four tactical arrows. Cloak creates a stationary bubble that cloaks Ivara and allies. Dashwire creates a traversable zipline. Noise emits a high-pitched sound that attracts enemies to it. Sleep temporarily puts nearby enemies into a deep slumber."
+      },
+      {
+        "name": "Navigator",
+        "description": "Assume control of any projectile launched by Ivara and guide it to the target."
+      },
+      {
+        "name": "Prowl",
+        "description": "Become invisible and steal loot from unsuspecting enemies or take out prey with deadly headshots."
+      },
+      {
+        "name": "Artemis Bow",
+        "description": "Summon a mighty bow and unleash a volley of devastating arrows."
+      }
+    ]
+  },
+  {
+    "name": "Jade",
+    "health": 365,
+    "shield": 450,
+    "armor": 135,
+    "power": 150,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon"
+    ],
+    "aura": [
+      "aura",
+      "vazarin"
+    ],
+    "passiveDescription": "Jade's profound understanding of the relationship between life and death grants her two Aura Mod Slots. Some of her Abilities apply Judgments, increasing enemy damage vulnerability by |CHANCE|% for |DURATION|s.",
+    "abilities": [
+      {
+        "name": "Light's Judgment",
+        "description": "Create a well of light that heals allies and hurts enemies. Those who enter the well will be highlighted by Judgments."
+      },
+      {
+        "name": "Symphony Of Mercy",
+        "description": "Cycle through three songs that strengthen allies. Power of The Seven increases Ability Strength. Deathbringer increases Weapon Damage. Spirit of Resilience increases Shield Effectiveness. Extend the duration of each song by killing enemies surrounded by Judgments."
+      },
+      {
+        "name": "Ophanim Eyes",
+        "description": "Jade summons an accusatory gaze that slows nearby enemies and dissolves their Shields and Armor. When the gaze falls upon allies, they can be revived from a distance."
+      },
+      {
+        "name": "Glory On High",
+        "description": "Soar with destructive power. Use alternate-fire to detonate Judgments, causing an explosion of Jade Light. Enemies inside the Light's Judgment radius empower the explosion."
+      }
+    ]
+  },
+  {
+    "name": "Khora",
+    "health": 365,
+    "shield": 270,
+    "armor": 290,
+    "power": 140,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "The ferocious kavat, Venari, fights by Khora's side and provides her with a |SPEED|% speed boost while active. If killed, Venari will reappear after |RESPAWN|s.",
+    "abilities": [
+      {
+        "name": "Whipclaw",
+        "description": "Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw."
+      },
+      {
+        "name": "Ensnare",
+        "description": "Bind a hapless target in living metal, entangling others who stray too close. Whipclaw will refresh the trap allowing it to capture more enemies."
+      },
+      {
+        "name": "Venari",
+        "description": "Command Venari to focus on a target. Hold to cycle between Attack, Protect, and Heal postures. If Venari is killed, use this ability to revive her instantly."
+      },
+      {
+        "name": "Strangledome",
+        "description": "Weave a dome of living chain that ensnares and strangles any enemy within, and any foolish enough to approach. Foes outside the trap will try to hasten their comrade's deaths by shooting them. Crack Whipclaw on the dome to further damage any trapped enemies."
+      }
+    ]
+  },
+  {
+    "name": "Khora Prime",
+    "health": 365,
+    "shield": 365,
+    "armor": 345,
+    "power": 175,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "madurai",
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "The ferocious kavat, Venari, fights by Khora's side and provides her with a |SPEED|% speed boost while active. If killed, Venari will reappear after |RESPAWN|s.",
+    "abilities": [
+      {
+        "name": "Whipclaw",
+        "description": "Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw."
+      },
+      {
+        "name": "Ensnare",
+        "description": "Bind a hapless target in living metal, entangling others who stray too close. Whipclaw will refresh the trap allowing it to capture more enemies."
+      },
+      {
+        "name": "Venari",
+        "description": "Command Venari to focus on a target. Hold to cycle between Attack, Protect, and Heal postures. If Venari is killed, use this ability to revive her instantly."
+      },
+      {
+        "name": "Strangledome",
+        "description": "Weave a dome of living chain that ensnares and strangles any enemy within, and any foolish enough to approach. Foes outside the trap will try to hasten their comrade's deaths by shooting them. Crack Whipclaw on the dome to further damage any trapped enemies."
+      }
+    ]
+  },
+  {
+    "name": "Koumei",
+    "health": 344,
+    "shield": 122,
+    "armor": 444,
+    "power": 122,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Every |DURATION| seconds, one of Koumei's weapons will inflict random Status Effects for |DURATION| seconds.",
+    "abilities": [
+      {
+        "name": "Kumihimo",
+        "description": "Weave the threads of destiny. Enemies who touch the threads suffer a random Elemental Status Effect.\n\nA roll of triple sixes creates threads that inflict one of every Elemental Status Effect."
+      },
+      {
+        "name": "Omikuji",
+        "description": "Koumei glimpses a favorable future and the precise steps needed to reach it. Complete the challenge to earn a Decree. Unlucky rolls add a debuff, but you can hold the ability to reject the Omikuji.\n\nA roll of triple sixes grants a Decree without a challenge."
+      },
+      {
+        "name": "Omamori",
+        "description": "Surround yourself with Omamori Charms, each with a chance to have enemy attacks heal you instead of damage you. The number of charms is determined by Koumei's dice roll.\n\nA roll of triple sixes grants invulnerability for the duration of your Omamori Charms."
+      },
+      {
+        "name": "Bunraku",
+        "description": "Wield your foe\u2019s fate threads like the strings of marionettes. Koumei\u2019s dice determine how many Status Effects foes in front of Koumei will suffer.\n\nA roll of triple sixes causes further Status Effects over time and extends Bunraku to enemies behind Koumei."
+      }
+    ]
+  },
+  {
+    "name": "Kullervo",
+    "health": 1005,
+    "shield": 0,
+    "armor": 550,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Kullervo boasts +|EFFICIENCY|% Heavy Attack Efficiency and +|WINDUP|% Heavy Attack Wind Up Speed on all melee weapons.",
+    "abilities": [
+      {
+        "name": "Wrathful Advance",
+        "description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\n(HOLD) Teleport to any marked location."
+      },
+      {
+        "name": "Recompense",
+        "description": "Kullervo surrounds himself with daggers. Each dagger that strikes an enemy restores his health, but each dagger that misses an enemy strikes Kullervo, dealing a bit of damage. When Kullervo has max Health, he receives Overguard from struck enemies."
+      },
+      {
+        "name": "Collective Curse",
+        "description": "Kullervo sends forth a curse that binds enemies. When a cursed enemy takes damage from him, every other cursed enemy also suffers a portion of that damage."
+      },
+      {
+        "name": "Storm Of Ukko",
+        "description": "The Void answers Kullervo's invocation with a storm of daggers that rain down upon his enemies."
+      }
+    ]
+  },
+  {
+    "name": "Lavos",
+    "health": 540,
+    "shield": 270,
+    "armor": 575,
+    "power": 0,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Energy and Universal Orbs give Lavos status immunity for |DURATION|s.\n\nHold any ability to imbue the next cast with additional Elemental Damage and Status.",
+    "abilities": [
+      {
+        "name": "Ophidian Bite",
+        "description": "Lash out with a toxic serpentine strike, consuming the target to heal Lavos.\n\nHold to imbue all abilities with <DT_POISON_COLOR>Toxin."
+      },
+      {
+        "name": "Vial Rush",
+        "description": "Dash forward, crashing through enemies and leaving an icy trail of broken vials.\n\nHold to imbue the next ability cast with <DT_FREEZE_COLOR>Cold."
+      },
+      {
+        "name": "Transmutation Probe",
+        "description": "Launch a probe that converts Health and Energy Orbs into Universal Orbs that provide both, and ammo pickups into Universal Ammo Pickups. The probe shocks enemies in close proximity. Each electrocuted foe reduces other ability cooldowns by 1.5s.\n\nHold to imbue the next ability cast with <DT_ELECTRICITY_COLOR>Electricity."
+      },
+      {
+        "name": "Catalyze",
+        "description": "Catalyst Probes erupt from Lavos and douse combatants in a fiery gel. Damage is doubled for each element afflicting an enemy.\n\nHold to imbue the next ability cast with <DT_FIRE_COLOR>Heat."
+      }
+    ]
+  },
+  {
+    "name": "Lavos Prime",
+    "health": 600,
+    "shield": 310,
+    "armor": 575,
+    "power": 0,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "vazarin",
+      "naramon",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Energy and Universal Orbs give Lavos status immunity for |DURATION|s.\n\nHold any ability to imbue the next cast with additional Elemental Damage and Status.",
+    "abilities": [
+      {
+        "name": "Ophidian Bite",
+        "description": "Lash out with a toxic serpentine strike, consuming the target to heal Lavos.\n\nHold to imbue all abilities with <DT_POISON_COLOR>Toxin."
+      },
+      {
+        "name": "Vial Rush",
+        "description": "Dash forward, crashing through enemies and leaving an icy trail of broken vials.\n\nHold to imbue the next ability cast with <DT_FREEZE_COLOR>Cold."
+      },
+      {
+        "name": "Transmutation Probe",
+        "description": "Launch a probe that converts Health and Energy Orbs into Universal Orbs that provide both, and ammo pickups into Universal Ammo Pickups. The probe shocks enemies in close proximity. Each electrocuted foe reduces other ability cooldowns by 1.5s.\n\nHold to imbue the next ability cast with <DT_ELECTRICITY_COLOR>Electricity."
+      },
+      {
+        "name": "Catalyze",
+        "description": "Catalyst Probes erupt from Lavos and douse combatants in a fiery gel. Damage is doubled for each element afflicting an enemy.\n\nHold to imbue the next ability cast with <DT_FIRE_COLOR>Heat."
+      }
+    ]
+  },
+  {
+    "name": "Limbo",
+    "health": 270,
+    "shield": 180,
+    "armor": 105,
+    "power": 175,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "madurai",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Dodge to enter and exit the Rift. Entering leaves behind a small Rift portal lasting |DURATION|s. Energy slowly recharges in the Rift, and each enemy killed in there also gives |ENERGY| Energy.",
+    "abilities": [
+      {
+        "name": "Banish",
+        "description": "Casts a wave of Rift energy that damages hostiles while pushing enemies and allies out of Limbo's current plane of existence."
+      },
+      {
+        "name": "Stasis",
+        "description": "Freezes Rift-bound enemies. While active, enemy projectiles are arrested in mid-air, resuming its trajectory when stasis ends."
+      },
+      {
+        "name": "Rift Surge",
+        "description": "Surges nearby Rift-bound enemies with Rift energy. When killed the Rift Surge is transferred to a nearby enemy outside the rift. Surged enemies that leave the Rift perform a radial Banish."
+      },
+      {
+        "name": "Cataclysm",
+        "description": "A violent blast of Void energy tears open a pocket of rift plane which can sustain itself for a short period before collapsing in another lethal blast."
+      }
+    ]
+  },
+  {
+    "name": "Limbo Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 135,
+    "power": 215,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "madurai",
+      "madurai",
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Dodge to enter and exit the Rift. Entering leaves behind a small Rift portal lasting |DURATION|s. Energy slowly recharges in the Rift, and each enemy killed in there also gives |ENERGY| Energy.",
+    "abilities": [
+      {
+        "name": "Banish",
+        "description": "Casts a wave of Rift energy that damages hostiles while pushing enemies and allies out of Limbo's current plane of existence."
+      },
+      {
+        "name": "Stasis",
+        "description": "Freezes Rift-bound enemies. While active, enemy projectiles are arrested in mid-air, resuming its trajectory when stasis ends."
+      },
+      {
+        "name": "Rift Surge",
+        "description": "Surges nearby Rift-bound enemies with Rift energy. When killed the Rift Surge is transferred to a nearby enemy outside the rift. Surged enemies that leave the Rift perform a radial Banish."
+      },
+      {
+        "name": "Cataclysm",
+        "description": "A violent blast of Void energy tears open a pocket of rift plane which can sustain itself for a short period before collapsing in another lethal blast."
+      }
+    ]
+  },
+  {
+    "name": "Loki",
+    "health": 180,
+    "shield": 180,
+    "armor": 105,
+    "power": 175,
+    "sprintSpeed": 1.25,
+    "polarities": [
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Able to hang from walls |MULT|x longer than normal.",
+    "abilities": [
+      {
+        "name": "Decoy",
+        "description": "Loki deploys a holographic copy of himself that draws enemy fire. The decoy gains health and shield based on enemies nearby."
+      },
+      {
+        "name": "Invisibility",
+        "description": "Loki camouflages himself, becoming invisible to enemies."
+      },
+      {
+        "name": "Switch Teleport",
+        "description": "Loki instantaneously swaps positions with a target, confusing the enemy."
+      },
+      {
+        "name": "Radial Disarm",
+        "description": "Lets forth a wave of energy, disrupting the projectile weapons of enemies in range and forcing them to revert to melee combat."
+      }
+    ]
+  },
+  {
+    "name": "Loki Prime",
+    "health": 180,
+    "shield": 180,
+    "armor": 135,
+    "power": 215,
+    "sprintSpeed": 1.25,
+    "polarities": [
+      "vazarin",
+      "vazarin",
+      "madurai",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Able to hang from walls |MULT|x longer than normal.",
+    "abilities": [
+      {
+        "name": "Decoy",
+        "description": "Loki deploys a holographic copy of himself that draws enemy fire. The decoy gains health and shield based on enemies nearby."
+      },
+      {
+        "name": "Invisibility",
+        "description": "Loki camouflages himself, becoming invisible to enemies."
+      },
+      {
+        "name": "Switch Teleport",
+        "description": "Loki instantaneously swaps positions with a target, confusing the enemy."
+      },
+      {
+        "name": "Radial Disarm",
+        "description": "Lets forth a wave of energy, disrupting the projectile weapons of enemies in range and forcing them to revert to melee combat."
+      }
+    ]
+  },
+  {
+    "name": "Mag",
+    "health": 180,
+    "shield": 455,
+    "armor": 105,
+    "power": 140,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Nearby items gravitate toward Mag for easy collection.",
+    "abilities": [
+      {
+        "name": "Pull",
+        "description": "Mag stuns enemies as she manifests a magnetic vortex. The vortex pulls in Polarize Shards and stunned enemies to place them directly in front of her."
+      },
+      {
+        "name": "Magnetize",
+        "description": "(TAP) Enclose a target in a magnetic field that ensnares nearby enemies and deals damage over time. The field pulls Polarize Shards that orbited Mag and shrapnel into the deadly mix.\n(HOLD) Mag surrounds herself in a magnetic field that absorbs ranged attacks and reflects damage back in a destructive cone."
+      },
+      {
+        "name": "Polarize",
+        "description": "Emit an energy pulse that depletes enemy shields and armor as it restores ally shields. Debris left over from the pulse becomes Polarize Shards. Nearby Polarize Shards orbit Mag and cut enemies, inflicting <DT_SLASH_COLOR>Slash Status Effect."
+      },
+      {
+        "name": "Crush",
+        "description": "Magnetize the bones of nearby enemies, causing them to collapse upon themselves."
+      }
+    ]
+  },
+  {
+    "name": "Mag Prime",
+    "health": 270,
+    "shield": 455,
+    "armor": 135,
+    "power": 215,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "naramon",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Nearby items gravitate toward Mag for easy collection.",
+    "abilities": [
+      {
+        "name": "Pull",
+        "description": "Mag stuns enemies as she manifests a magnetic vortex. The vortex pulls in Polarize Shards and stunned enemies to place them directly in front of her."
+      },
+      {
+        "name": "Magnetize",
+        "description": "(TAP) Enclose a target in a magnetic field that ensnares nearby enemies and deals damage over time. The field pulls Polarize Shards that orbited Mag and shrapnel into the deadly mix.\n(HOLD) Mag surrounds herself in a magnetic field that absorbs ranged attacks and reflects damage back in a destructive cone."
+      },
+      {
+        "name": "Polarize",
+        "description": "Emit an energy pulse that depletes enemy shields and armor as it restores ally shields. Debris left over from the pulse becomes Polarize Shards. Nearby Polarize Shards orbit Mag and cut enemies, inflicting <DT_SLASH_COLOR>Slash Status Effect."
+      },
+      {
+        "name": "Crush",
+        "description": "Magnetize the bones of nearby enemies, causing them to collapse upon themselves."
+      }
+    ]
+  },
+  {
+    "name": "Mesa",
+    "health": 365,
+    "shield": 180,
+    "armor": 105,
+    "power": 100,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "naramon",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Shoot dual-wielded sidearms |SPEED|% faster and reload single-handed sidearms |RELOAD|% more rapidly. Gain |HEALTH| Bonus Health when not using Melee Weapons.",
+    "abilities": [
+      {
+        "name": "Ballistic Battery",
+        "description": "When activated, this power stores damage caused by guns. When triggered again, that damage is channelled through the next gunshot."
+      },
+      {
+        "name": "Shooting Gallery",
+        "description": "Gives an ally Extra Damage while jamming the guns of nearby enemies. This power shifts between team members."
+      },
+      {
+        "name": "Shatter Shield",
+        "description": "Envelops Mesa in a barrier of energy, reflecting back incoming bullet damage."
+      },
+      {
+        "name": "Peacemaker",
+        "description": "With intense focus, Mesa draws her Regulator pistols, shooting down her foes in rapid succession."
+      }
+    ]
+  },
+  {
+    "name": "Mesa Prime",
+    "health": 400,
+    "shield": 180,
+    "armor": 135,
+    "power": 140,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "naramon",
+      "naramon",
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Shoot dual-wielded sidearms |SPEED|% faster and reload single-handed sidearms |RELOAD|% more rapidly. Gain |HEALTH| Bonus Health when not using Melee Weapons.",
+    "abilities": [
+      {
+        "name": "Ballistic Battery",
+        "description": "When activated, this power stores damage caused by guns. When triggered again, that damage is channelled through the next gunshot."
+      },
+      {
+        "name": "Shooting Gallery",
+        "description": "Gives an ally Extra Damage while jamming the guns of nearby enemies. This power shifts between team members."
+      },
+      {
+        "name": "Shatter Shield",
+        "description": "Envelops Mesa in a barrier of energy, reflecting back incoming bullet damage."
+      },
+      {
+        "name": "Peacemaker",
+        "description": "With intense focus, Mesa draws her Regulator pistols, shooting down her foes in rapid succession."
+      }
+    ]
+  },
+  {
+    "name": "Mirage",
+    "health": 200,
+    "shield": 200,
+    "armor": 105,
+    "power": 175,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Sliding lasts |DURATION|% longer and acrobatic maneuvers are |SPEED|% faster.",
+    "abilities": [
+      {
+        "name": "Hall Of Mirrors",
+        "description": "Mirage creates an entourage of doppelgangers to confuse and distract the enemy."
+      },
+      {
+        "name": "Sleight Of Hand",
+        "description": "Booby trap nearby objects while conjuring an irresistible jewel that bursts with radial blind when touched in darkness, or a radial explosion in light. Conjure multiple smaller jewels with the help of Hall of Mirrors."
+      },
+      {
+        "name": "Eclipse",
+        "description": "(TAP) Temporarily reduce the damage Mirage takes from enemies.\n(HOLD) Temporarily increase Mirage's weapon damage."
+      },
+      {
+        "name": "Prism",
+        "description": "Fires an energy prism that shoots lasers in all directions. Activating again detonates the prism, blinding nearby foes."
+      }
+    ]
+  },
+  {
+    "name": "Mirage Prime",
+    "health": 200,
+    "shield": 310,
+    "armor": 185,
+    "power": 175,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "vazarin",
+      "vazarin",
+      "naramon",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Sliding lasts |DURATION|% longer and acrobatic maneuvers are |SPEED|% faster.",
+    "abilities": [
+      {
+        "name": "Hall Of Mirrors",
+        "description": "Mirage creates an entourage of doppelgangers to confuse and distract the enemy."
+      },
+      {
+        "name": "Sleight Of Hand",
+        "description": "Booby trap nearby objects while conjuring an irresistible jewel that bursts with radial blind when touched in darkness, or a radial explosion in light. Conjure multiple smaller jewels with the help of Hall of Mirrors."
+      },
+      {
+        "name": "Eclipse",
+        "description": "(TAP) Temporarily reduce the damage Mirage takes from enemies.\n(HOLD) Temporarily increase Mirage's weapon damage."
+      },
+      {
+        "name": "Prism",
+        "description": "Fires an energy prism that shoots lasers in all directions. Activating again detonates the prism, blinding nearby foes."
+      }
+    ]
+  },
+  {
+    "name": "Nekros",
+    "health": 270,
+    "shield": 235,
+    "armor": 105,
+    "power": 100,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "vazarin",
+      "madurai"
+    ],
+    "aura": null,
+    "passiveDescription": "Restore |HEALTH| Health with every enemy death within |RADIUS|m.",
+    "abilities": [
+      {
+        "name": "Soul Punch",
+        "description": "A blow so powerful, it turns the enemy's very soul into a deadly projectile, damaging all in its path. Enemies that survive the blow are Marked for Harvest and become one of Nekros' Shadows of the Dead if killed while marked."
+      },
+      {
+        "name": "Terrify",
+        "description": "Cast fear into the hearts of nearby enemies, causing them to run away in terror."
+      },
+      {
+        "name": "Desecrate",
+        "description": "Forces fallen enemies around you to drop additional loot."
+      },
+      {
+        "name": "Shadows Of The Dead",
+        "description": "Summon shadow versions of vanquished enemies to fight alongside you for a short period."
+      }
+    ]
+  },
+  {
+    "name": "Nekros Prime",
+    "health": 270,
+    "shield": 455,
+    "armor": 135,
+    "power": 140,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "vazarin",
+      "naramon"
+    ],
+    "aura": null,
+    "passiveDescription": "Restore |HEALTH| Health with every enemy death within |RADIUS|m.",
+    "abilities": [
+      {
+        "name": "Soul Punch",
+        "description": "A blow so powerful, it turns the enemy's very soul into a deadly projectile, damaging all in its path. Enemies that survive the blow are Marked for Harvest and become one of Nekros' Shadows of the Dead if killed while marked."
+      },
+      {
+        "name": "Terrify",
+        "description": "Cast fear into the hearts of nearby enemies, causing them to run away in terror."
+      },
+      {
+        "name": "Desecrate",
+        "description": "Forces fallen enemies around you to drop additional loot."
+      },
+      {
+        "name": "Shadows Of The Dead",
+        "description": "Summon shadow versions of vanquished enemies to fight alongside you for a short period."
+      }
+    ]
+  },
+  {
+    "name": "Nezha",
+    "health": 365,
+    "shield": 135,
+    "armor": 200,
+    "power": 175,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Slide |SPEED|% faster and go |RANGE|% farther.",
+    "abilities": [
+      {
+        "name": "Fire Walker",
+        "description": "Blaze a trail of flames, scorching enemies and cleansing allies. Teleporting blasts the landing area with a ring of fire."
+      },
+      {
+        "name": "Blazing Chakram",
+        "description": "Hurl a flaming ring that sets enemies ablaze making them vulnerable to any damage. Flaming enemies drop Restorative Orbs on death. Charge to amplify the power of the ring, and reactivate to instantly travel to the ring's location."
+      },
+      {
+        "name": "Warding Halo",
+        "description": "Create a protective ring of fire, that also stuns and damages enemies who get too close."
+      },
+      {
+        "name": "Divine Spears",
+        "description": "Impale nearby enemies on spears that erupt from the below. Activate again to slam surviving enemies back into the ground."
+      }
+    ]
+  },
+  {
+    "name": "Nezha Prime",
+    "health": 365,
+    "shield": 135,
+    "armor": 265,
+    "power": 175,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "vazarin",
+      "madurai",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Slide |SPEED|% faster and go |RANGE|% farther.",
+    "abilities": [
+      {
+        "name": "Fire Walker",
+        "description": "Blaze a trail of flames, scorching enemies and cleansing allies. Teleporting blasts the landing area with a ring of fire."
+      },
+      {
+        "name": "Blazing Chakram",
+        "description": "Hurl a flaming ring that sets enemies ablaze making them vulnerable to any damage. Flaming enemies drop Restorative Orbs on death. Charge to amplify the power of the ring, and reactivate to instantly travel to the ring's location."
+      },
+      {
+        "name": "Warding Halo",
+        "description": "Create a protective ring of fire, that also stuns and damages enemies who get too close."
+      },
+      {
+        "name": "Divine Spears",
+        "description": "Impale nearby enemies on spears that erupt from the below. Activate again to slam surviving enemies back into the ground."
+      }
+    ]
+  },
+  {
+    "name": "Nidus",
+    "health": 675,
+    "shield": 0,
+    "armor": 350,
+    "power": 100,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "If Nidus is killed with at least |STACKS| stacks of Mutation, those |STACKS| stacks are consumed; this grants |DURATION|s of invulnerability and restores Health to |HEAL|%.",
+    "abilities": [
+      {
+        "name": "Virulence",
+        "description": "Rupture the ground with a damaging fungal growth that steals energy from each enemy it strikes. For every five enemies hit, the Infestation mutates, multiplying its destructive force."
+      },
+      {
+        "name": "Larva",
+        "description": "Spawn an Infested pod that erupts with tendrils, latches onto nearby enemies and pulls them in. Enemies killed while held have a chance of generating a Mutation stack."
+      },
+      {
+        "name": "Parasitic Link",
+        "description": "Bind to a target with parasitic link. When cast on an ally, both the host and Nidus have their Ability Strength and Weapon Damage increased. Linked enemies take some of the damage inflicted on Nidus."
+      },
+      {
+        "name": "Ravenous",
+        "description": "Gluttonous maggots swarm nearby enemies, feasting until they are hit with Virulence and burst with Infestation. The maggots benefit from Mutation and each enemy hit adds to the Mutation stack."
+      }
+    ]
+  },
+  {
+    "name": "Nidus Prime",
+    "health": 825,
+    "shield": 0,
+    "armor": 425,
+    "power": 140,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "If Nidus is killed with at least |STACKS| stacks of Mutation, those |STACKS| stacks are consumed; this grants |DURATION|s of invulnerability and restores Health to |HEAL|%.",
+    "abilities": [
+      {
+        "name": "Virulence",
+        "description": "Rupture the ground with a damaging fungal growth that steals energy from each enemy it strikes. For every five enemies hit, the Infestation mutates, multiplying its destructive force."
+      },
+      {
+        "name": "Larva",
+        "description": "Spawn an Infested pod that erupts with tendrils, latches onto nearby enemies and pulls them in. Enemies killed while held have a chance of generating a Mutation stack."
+      },
+      {
+        "name": "Parasitic Link",
+        "description": "Bind to a target with parasitic link. When cast on an ally, both the host and Nidus have their Ability Strength and Weapon Damage increased. Linked enemies take some of the damage inflicted on Nidus."
+      },
+      {
+        "name": "Ravenous",
+        "description": "Gluttonous maggots swarm nearby enemies, feasting until they are hit with Virulence and burst with Infestation. The maggots benefit from Mutation and each enemy hit adds to the Mutation stack."
+      }
+    ]
+  },
+  {
+    "name": "Nokko",
+    "health": 150,
+    "shield": 300,
+    "armor": 135,
+    "power": 130,
+    "sprintSpeed": 1.25,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Upon receiving fatal damage, Nokko reverts to his Sprodling form and his active mushrooms will glow, reviving Nokko when touched. Orbs spawned will grant a speed boost but not healing. If a glowing mushroom is not reached in time, Nokko will automatically use a self-revive.",
+    "abilities": [
+      {
+        "name": "Stinkbrain",
+        "description": "Throw a mushroom that periodically sheds poisonous spores, inflicting <DT_VIRAL_COLOR> Viral Damage and Status Effect upon nearby enemies while also lulling them to sleep."
+      },
+      {
+        "name": "Brightbonnet",
+        "description": "Release a rejuvenating mushroom that emits a radial pulse, giving Nokko and his allies' <ENERGY> Energy and applying a buff to Ability Strength that lasts for a short time."
+      },
+      {
+        "name": "Reroot",
+        "description": "Revert to Sprodling form, spawning orbs that heal Nokko and grant a speed boost. While in this state, Nokko is untargetable and heals gradually."
+      },
+      {
+        "name": "Sporespring",
+        "description": "Unleash a chaotic ballistic mushroom that seeks enemies and bounces explosively off whatever it touches. Contact with any of Nokko\u2019s mushrooms invigorates them, doubling their pulse rate."
+      }
+    ]
+  },
+  {
+    "name": "Nova",
+    "health": 270,
+    "shield": 180,
+    "armor": 105,
+    "power": 175,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "madurai",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Enemies killed while slowed down have |CHANCE|% to drop health orbs. Enemies killed while sped up have |CHANCE|% to drop energy orbs.",
+    "abilities": [
+      {
+        "name": "Null Star",
+        "description": "Creates antimatter particles that orbit Nova and attack nearby targets. Each active particle reduces damage to Nova's Health and Shields."
+      },
+      {
+        "name": "Antimatter Drop",
+        "description": "Launch a large particle of charged antimatter that will detonate on contact. Direct the particle by aiming, shoot it to charge it further. Deals <DT_EXPLOSION_COLOR>Blast Damage with a guaranteed Status Effect."
+      },
+      {
+        "name": "Wormhole",
+        "description": "Creates a wormhole allowing instantaneous travel. Hold the ability to visualize placement."
+      },
+      {
+        "name": "Molecular Prime",
+        "description": "Primes all enemies in an expanding radius with volatile antimatter. Press the ability to slow down enemy movement, hold the ability to speed them up."
+      }
+    ]
+  },
+  {
+    "name": "Nova Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 135,
+    "power": 215,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "madurai",
+      "madurai",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Enemies killed while slowed down have |CHANCE|% to drop health orbs. Enemies killed while sped up have |CHANCE|% to drop energy orbs.",
+    "abilities": [
+      {
+        "name": "Null Star",
+        "description": "Creates antimatter particles that orbit Nova and attack nearby targets. Each active particle reduces damage to Nova's Health and Shields."
+      },
+      {
+        "name": "Antimatter Drop",
+        "description": "Launch a large particle of charged antimatter that will detonate on contact. Direct the particle by aiming, shoot it to charge it further. Deals <DT_EXPLOSION_COLOR>Blast Damage with a guaranteed Status Effect."
+      },
+      {
+        "name": "Wormhole",
+        "description": "Creates a wormhole allowing instantaneous travel. Hold the ability to visualize placement."
+      },
+      {
+        "name": "Molecular Prime",
+        "description": "Primes all enemies in an expanding radius with volatile antimatter. Press the ability to slow down enemy movement, hold the ability to speed them up."
+      }
+    ]
+  },
+  {
+    "name": "Nyx",
+    "health": 270,
+    "shield": 270,
+    "armor": 105,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Nyx gains +|CRITICAL|% Critical Chance on Primary and Secondary weapons per Confused enemy within <AFFINITY_SHARE>Affinity Range, up to +|MAX|%.",
+    "abilities": [
+      {
+        "name": "Mind Control",
+        "description": "Nyx seizes control of a target's mind, compelling them to fight for the Tenno cause. Controlled enemies have increased <DT_RADIATION_COLOR>Radiation Status Chance. When Nyx shoots them, they also have an increased Damage Multiplier."
+      },
+      {
+        "name": "Psychic Bolts",
+        "description": "Nyx unleashes a volley of psychic bolts that track and strike nearby enemies with telekinetic precision. When enemies are slain, additional bolts scatter to new targets. Striking foes weakens their defenses and transfers a portion to Nyx."
+      },
+      {
+        "name": "Chaos",
+        "description": "Nyx releases a devastating psychic pulse, disorienting enemies in a wide radius and forcing them to turn on each other. Confused foes lash out at random factions."
+      },
+      {
+        "name": "Absorb",
+        "description": "Nyx draws in and contains the damage dealt to her and the damage confused enemies deal to each other then converts it into a devastating radial blast. Following the blast, she enters a brief invulnerable state and gains a Weapon Damage boost proportional to the absorbed damage."
+      }
+    ]
+  },
+  {
+    "name": "Nyx Prime",
+    "health": 270,
+    "shield": 365,
+    "armor": 135,
+    "power": 175,
+    "sprintSpeed": 1.125,
+    "polarities": [
+      "madurai",
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Nyx gains +|CRITICAL|% Critical Chance on Primary and Secondary weapons per Confused enemy within <AFFINITY_SHARE>Affinity Range, up to +|MAX|%.",
+    "abilities": [
+      {
+        "name": "Mind Control",
+        "description": "Nyx seizes control of a target's mind, compelling them to fight for the Tenno cause. Controlled enemies have increased <DT_RADIATION_COLOR>Radiation Status Chance. When Nyx shoots them, they also have an increased Damage Multiplier."
+      },
+      {
+        "name": "Psychic Bolts",
+        "description": "Nyx unleashes a volley of psychic bolts that track and strike nearby enemies with telekinetic precision. When enemies are slain, additional bolts scatter to new targets. Striking foes weakens their defenses and transfers a portion to Nyx."
+      },
+      {
+        "name": "Chaos",
+        "description": "Nyx releases a devastating psychic pulse, disorienting enemies in a wide radius and forcing them to turn on each other. Confused foes lash out at random factions."
+      },
+      {
+        "name": "Absorb",
+        "description": "Nyx draws in and contains the damage dealt to her and the damage confused enemies deal to each other then converts it into a devastating radial blast. Following the blast, she enters a brief invulnerable state and gains a Weapon Damage boost proportional to the absorbed damage."
+      }
+    ]
+  },
+  {
+    "name": "Oberon",
+    "health": 365,
+    "shield": 270,
+    "armor": 385,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Oberon grants Righteous Negation to himself and his allies in <AFFINITY_SHARE>Affinity Range when he collects <HEALTH>Health Orbs, protecting players against the next instance of damage. Stacks up to |STACKS| times.",
+    "abilities": [
+      {
+        "name": "Smite",
+        "description": "Focuses deadly energy within a target, dealing massive damage and removing all of its defenses, including Overguard. Enemies near the target also take a portion of the damage."
+      },
+      {
+        "name": "Hallowed Ground",
+        "description": "Sanctifies the ground around Oberon, inflicting <DT_RADIATION_COLOR>Radiation Damage to all enemies within the radius. Also grants protection against Status Effects for Oberon and his allies."
+      },
+      {
+        "name": "Renewal",
+        "description": "Generates a protective aura that grants bonus Armor to Oberon and his allies and restores allies\u2019 Health over time. Healing is doubled while within the radius of Hallowed Ground."
+      },
+      {
+        "name": "Reckoning",
+        "description": "Lifts enemies into the air and then hurls them down with conviction, removing their Armor. Enemies hit by this ability will grant Oberon additional Armor and have a chance to spawn a <HEALTH>Health Orb when they die."
+      }
+    ]
+  },
+  {
+    "name": "Oberon Prime",
+    "health": 365,
+    "shield": 270,
+    "armor": 450,
+    "power": 215,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "naramon",
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Oberon grants Righteous Negation to himself and his allies in <AFFINITY_SHARE>Affinity Range when he collects <HEALTH>Health Orbs, protecting players against the next instance of damage. Stacks up to |STACKS| times.",
+    "abilities": [
+      {
+        "name": "Smite",
+        "description": "Focuses deadly energy within a target, dealing massive damage and removing all of its defenses, including Overguard. Enemies near the target also take a portion of the damage."
+      },
+      {
+        "name": "Hallowed Ground",
+        "description": "Sanctifies the ground around Oberon, inflicting <DT_RADIATION_COLOR>Radiation Damage to all enemies within the radius. Also grants protection against Status Effects for Oberon and his allies."
+      },
+      {
+        "name": "Renewal",
+        "description": "Generates a protective aura that grants bonus Armor to Oberon and his allies and restores allies\u2019 Health over time. Healing is doubled while within the radius of Hallowed Ground."
+      },
+      {
+        "name": "Reckoning",
+        "description": "Lifts enemies into the air and then hurls them down with conviction, removing their Armor. Enemies hit by this ability will grant Oberon additional Armor and have a chance to spawn a <HEALTH>Health Orb when they die."
+      }
+    ]
+  },
+  {
+    "name": "Octavia",
+    "health": 270,
+    "shield": 180,
+    "armor": 160,
+    "power": 175,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "naramon",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Replenish |ENERGY| energy over |DURATION|s for Octavia and allies within |RANGE|m when abilities are activated.",
+    "abilities": [
+      {
+        "name": "Mallet",
+        "description": "Rhythmically beats damage into nearby enemies and draws their fire. Damage inflicted on the Mallet increases its lethality."
+      },
+      {
+        "name": "Resonator",
+        "description": "Launches a rollerball that charms foes to follow it. Combines with the Mallet to create a roving ball of sonic destruction."
+      },
+      {
+        "name": "Metronome",
+        "description": "Grants buffs to those who consistently perform actions in time to Octavia's music. Timed jumps offer the Vivace speed buff. Crouching on the beat grants cloaking with the Nocturne buff. Firing rhythmically bestows Opera multishot buff. Timed melee swings give the Forte damage buff."
+      },
+      {
+        "name": "Amp",
+        "description": "Draws power from the decibel level of sound in the area and uses it to amplify a damage buff for Octavia and her allies. It also doubles the damage and range of nearby Mallets."
+      }
+    ]
+  },
+  {
+    "name": "Octavia Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 160,
+    "power": 215,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "vazarin",
+      "naramon",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Replenish |ENERGY| energy over |DURATION|s for Octavia and allies within |RANGE|m when abilities are activated.",
+    "abilities": [
+      {
+        "name": "Mallet",
+        "description": "Rhythmically beats damage into nearby enemies and draws their fire. Damage inflicted on the Mallet increases its lethality."
+      },
+      {
+        "name": "Resonator",
+        "description": "Launches a rollerball that charms foes to follow it. Combines with the Mallet to create a roving ball of sonic destruction."
+      },
+      {
+        "name": "Metronome",
+        "description": "Grants buffs to those who consistently perform actions in time to Octavia's music. Timed jumps offer the Vivace speed buff. Crouching on the beat grants cloaking with the Nocturne buff. Firing rhythmically bestows Opera multishot buff. Timed melee swings give the Forte damage buff."
+      },
+      {
+        "name": "Amp",
+        "description": "Draws power from the decibel level of sound in the area and uses it to amplify a damage buff for Octavia and her allies. It also doubles the damage and range of nearby Mallets."
+      }
+    ]
+  },
+  {
+    "name": "Oraxia",
+    "health": 575,
+    "shield": 125,
+    "armor": 125,
+    "power": 150,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Wall Latching grants Predator's Lurk, rendering Oraxia invisible for |DURATION|s. ",
+    "abilities": [
+      {
+        "name": "Mercy's Kiss",
+        "description": "Leap onto an enemy and pierce them with Oraxia\u2019s spider legs, dealing <DT_POISON_COLOR>Toxin Damage. Enemies defeated by this attack have a chance to drop Health or Energy Orbs."
+      },
+      {
+        "name": "Webbed Embrace",
+        "description": "Oraxia throws a creeping web to ensnare her prey. Enemies caught within the widening radius are trapped inside a cocoon that increases their Damage Vulnerability."
+      },
+      {
+        "name": "Widow's Brood",
+        "description": "Oraxia launches a barrage of stinging darts in front of her that applies <DT_POISON_COLOR> Toxin Status Effect. Poisoned enemies spawn Scuttlers when killed."
+      },
+      {
+        "name": "Silken Stride",
+        "description": "Unfurl Oraxia's spider legs and go on the prowl. Oraxia is immune to Status Effects and has increased Maximum Health. Ranged Weapons are imbued with <DT_POISON_COLOR> Toxin Damage. Killing enemies causes them to burst with <DT_POISON_COLOR>Toxin.\n\nSilken Thread: Tap Dodge to leap to a targeted surface."
+      }
+    ]
+  },
+  {
+    "name": "Orion & Sirius",
+    "health": 350,
+    "shield": 270,
+    "armor": 300,
+    "power": 200,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "vazarin",
+      "madurai",
+      "aura"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Swapping between them grants |EFFICIENCY|% Ability Efficiency for the next |COUNT| casts.\n\nWhen below 50 energy, Sirius & Orion will steal energy from each other.",
+    "abilities": [
+      {
+        "name": "Gravitic Slash",
+        "description": "Repel enemies with Orion's sinister scythe, dealing <DT_SLASH_COLOR>Slash Damage and Status Effect while reducing shields and armor.\n\n(HOLD) Swap to Sirius and use Coronal Ejection."
+      },
+      {
+        "name": "Astral Shell",
+        "description": "Envelop Orion in an Astral Shell. Upon taking damage the shell becomes a decoy that draws fire until it's destroyed.\n\n(HOLD) Swap to Sirius and use Jade Stars."
+      },
+      {
+        "name": "Event Horizon",
+        "description": "Orion forms a drifting black hole, trapping enemies within its gravity. Hitting the black hole with Gravitic Slash or Coronal Ejection will extend its duration and change its trajectory: Gravitic Slash will direct it away from Orion, and Coronal Ejection will pull it towards Sirius.\n\n(HOLD) Swap to Sirius and use Light's Sanctuary."
+      },
+      {
+        "name": "Celestial Clash",
+        "description": "Sirius & Orion take to the skies in a cosmic duel. Each attack consumes a Constellation Star to inflict colossal collateral <DT_EXPLOSION_COLOR>Blast damage. Match the star's color to the Warframes color to gain increased Critical Chance.\n\n|LEFT_ATTACK| Sirius attacks\n|RIGHT_ATTACK| Orion attacks\n\nGenerate Constellation Stars by using abilities. No more than two stars of the same color can be added in a row."
+      }
+    ]
+  },
+  {
+    "name": "Protea",
+    "health": 270,
+    "shield": 455,
+    "armor": 135,
+    "power": 175,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "aura",
+    "passiveDescription": "Every |CASTS|th Power Cast is granted +|STRENGTH|% Ability Strength.",
+    "abilities": [
+      {
+        "name": "Grenade Fan",
+        "description": "Throw out grenades in an arc.\n\n(TAP) SHRAPNEL VORTEX\nCreates a slashing, staggering swirl of shrapnel.\n\n(HOLD) SHIELD SATELLITES\nProtea reconfigures Grenades to work as overcharging shield generators, protecting her, her allies and companions. When Shields break, a Satellite is destroyed to double minimum Shield Gate invincibility time."
+      },
+      {
+        "name": "Blaze Artillery",
+        "description": "Deploys an artillery unit to blast plasma charges at enemies it faces. Each enemy hit increases the power of subsequent plasma attacks."
+      },
+      {
+        "name": "Dispensary",
+        "description": "Deploys a device that generates 3 pickups after a short delay: empowered health orb, universal ammo pack and energy orb."
+      },
+      {
+        "name": "Temporal Anchor",
+        "description": "Drops a Temporal Anchor which, after a short duration, Protea rewinds to trigger a temporal implosion. Implosion damage increases based on damage dealt between anchor drop and rewind. Everything lost or expended in that time is returned.\nDying while Anchor is active rewinds Protea to the anchor, saving her. Protea is knocked down and the anchor vanishes."
+      }
+    ]
+  },
+  {
+    "name": "Protea Prime",
+    "health": 270,
+    "shield": 455,
+    "armor": 185,
+    "power": 200,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "madurai",
+      "naramon",
+      "naramon"
+    ],
+    "aura": "aura",
+    "passiveDescription": "Every |CASTS|th Power Cast is granted +|STRENGTH|% Ability Strength.",
+    "abilities": [
+      {
+        "name": "Grenade Fan",
+        "description": "Throw out grenades in an arc.\n\n(TAP) SHRAPNEL VORTEX\nCreates a slashing, staggering swirl of shrapnel.\n\n(HOLD) SHIELD SATELLITES\nProtea reconfigures Grenades to work as overcharging shield generators, protecting her, her allies and companions. When Shields break, a Satellite is destroyed to double minimum Shield Gate invincibility time."
+      },
+      {
+        "name": "Blaze Artillery",
+        "description": "Deploys an artillery unit to blast plasma charges at enemies it faces. Each enemy hit increases the power of subsequent plasma attacks."
+      },
+      {
+        "name": "Dispensary",
+        "description": "Deploys a device that generates 3 pickups after a short delay: empowered health orb, universal ammo pack and energy orb."
+      },
+      {
+        "name": "Temporal Anchor",
+        "description": "Drops a Temporal Anchor which, after a short duration, Protea rewinds to trigger a temporal implosion. Implosion damage increases based on damage dealt between anchor drop and rewind. Everything lost or expended in that time is returned.\nDying while Anchor is active rewinds Protea to the anchor, saving her. Protea is knocked down and the anchor vanishes."
+      }
+    ]
+  },
+  {
+    "name": "Qorvex",
+    "health": 600,
+    "shield": 200,
+    "armor": 875,
+    "power": 150,
+    "sprintSpeed": 0.89999998,
+    "polarities": [
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Weapons wielded by Qorvex have an additional +|PUNCH_THROUGH| Punch Through.",
+    "abilities": [
+      {
+        "name": "Chyrinka Pillar",
+        "description": "Summon a Chyrinka Pillar that slows enemies. It pulses <DT_RADIATION_COLOR>Radiation Damage with a guaranteed Status Effect."
+      },
+      {
+        "name": "Containment Wall",
+        "description": "Contain the threat. Qorvex summons walls that slam together, damaging all enemies caught between them and inflicting <DT_RADIATION_COLOR>Radiation Status."
+      },
+      {
+        "name": "Disometric Guard",
+        "description": "Guard yourself and nearby allies against Status Effects. Each time Qorvex kills or assists in killing an enemy affected by <DT_RADIATION_COLOR>Radiation Status, the number of Status Effects Disometric Guard can prevent increases."
+      },
+      {
+        "name": "Crucible Blast",
+        "description": "Release a beam from Qorvex's Crucible Core. Each enemy struck suffers <DT_RADIATION_COLOR>Radiation Damage with a guaranteed Status Effect. Enemies affected by <DT_RADIATION_COLOR>Radiation Status explode in a chain reaction."
+      }
+    ]
+  },
+  {
+    "name": "Revenant",
+    "health": 270,
+    "shield": 635,
+    "armor": 135,
+    "power": 140,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Shield depletion smashes enemies within |RADIUS|m with a |DAMAGE| Damage knockdown shockwave.",
+    "abilities": [
+      {
+        "name": "Enthrall",
+        "description": "Convert a target into a zealous thrall. Thralls turn on their allies and enthrall through damage. On death, they disintegrate into a damaging pillar of energy. The thrall horde remains under Revenants spell until this ability runs out."
+      },
+      {
+        "name": "Mesmer Skin",
+        "description": "Become enveloped in Sentient energy, redirecting damage and stunning all those who dare attack. Stunned enemies can be Enthralled at no energy cost."
+      },
+      {
+        "name": "Reave",
+        "description": "Dash through enemies as a wall of sentient energy, leeching shields and health from any encountered, enhanced for thralls."
+      },
+      {
+        "name": "Danse Macabre",
+        "description": "Erupt with a multitude of Eidolon energy beams and sweep a circle of death around Revenant. The beams will modify their Damage Type to target select defenses, while incoming damage is redirected back into the beams. Hold fire to boost Status Effects and Damage, at the cost of increased energy consumption. Thralls killed by this ability leave overshield pickups."
+      }
+    ]
+  },
+  {
+    "name": "Revenant Prime",
+    "health": 270,
+    "shield": 825,
+    "armor": 135,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "naramon",
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Shield depletion smashes enemies within |RADIUS|m with a |DAMAGE| Damage knockdown shockwave.",
+    "abilities": [
+      {
+        "name": "Enthrall",
+        "description": "Convert a target into a zealous thrall. Thralls turn on their allies and enthrall through damage. On death, they disintegrate into a damaging pillar of energy. The thrall horde remains under Revenants spell until this ability runs out."
+      },
+      {
+        "name": "Mesmer Skin",
+        "description": "Become enveloped in Sentient energy, redirecting damage and stunning all those who dare attack. Stunned enemies can be Enthralled at no energy cost."
+      },
+      {
+        "name": "Reave",
+        "description": "Dash through enemies as a wall of sentient energy, leeching shields and health from any encountered, enhanced for thralls."
+      },
+      {
+        "name": "Danse Macabre",
+        "description": "Erupt with a multitude of Eidolon energy beams and sweep a circle of death around Revenant. The beams will modify their Damage Type to target select defenses, while incoming damage is redirected back into the beams. Hold fire to boost Status Effects and Damage, at the cost of increased energy consumption. Thralls killed by this ability leave overshield pickups."
+      }
+    ]
+  },
+  {
+    "name": "Rhino",
+    "health": 270,
+    "shield": 455,
+    "armor": 240,
+    "power": 100,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "vazarin",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Emit a shockwave dealing |DAMAGE| damage after landing from a great height.",
+    "abilities": [
+      {
+        "name": "Rhino Charge",
+        "description": "Rhino charges towards a target, clobbering any in his path and goring his victim."
+      },
+      {
+        "name": "Iron Skin",
+        "description": "Rhino hardens his skin, insulating himself from all damage and gaining Overguard."
+      },
+      {
+        "name": "Roar",
+        "description": "Grants all nearby Warframes increased damage for a short duration."
+      },
+      {
+        "name": "Rhino Stomp",
+        "description": "Rhino stomps with force sufficient to disrupt time, tumbling enemies around him in stasis."
+      }
+    ]
+  },
+  {
+    "name": "Rhino Prime",
+    "health": 270,
+    "shield": 455,
+    "armor": 290,
+    "power": 100,
+    "sprintSpeed": 1,
+    "polarities": [
+      "vazarin",
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Emit a shockwave dealing |DAMAGE| damage after landing from a great height.",
+    "abilities": [
+      {
+        "name": "Rhino Charge",
+        "description": "Rhino charges towards a target, clobbering any in his path and goring his victim."
+      },
+      {
+        "name": "Iron Skin",
+        "description": "Rhino hardens his skin, insulating himself from all damage and gaining Overguard."
+      },
+      {
+        "name": "Roar",
+        "description": "Grants all nearby Warframes increased damage for a short duration."
+      },
+      {
+        "name": "Rhino Stomp",
+        "description": "Rhino stomps with force sufficient to disrupt time, tumbling enemies around him in stasis."
+      }
+    ]
+  },
+  {
+    "name": "Saryn",
+    "health": 365,
+    "shield": 270,
+    "armor": 240,
+    "power": 175,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Status Effects inflicted upon enemies last |DURATION|% longer.",
+    "abilities": [
+      {
+        "name": "Spores",
+        "description": "Inflict a target with a pox of <DT_CORROSIVE_COLOR>Corrosive spores. Spread spores to nearby enemies by destroying them or killing their host. The longer the Spore spreads, its damage will increase."
+      },
+      {
+        "name": "Molt",
+        "description": "Shedding her skin like a snake, Saryn leaves a decoy behind to draw fire from enemies."
+      },
+      {
+        "name": "Toxic Lash",
+        "description": "While active, attacks deal additional <DT_POISON_COLOR>Toxin Damage; this effect is doubled for Melee Strikes. Instantly burst spores when attacking afflicted enemies."
+      },
+      {
+        "name": "Miasma",
+        "description": "Release a poisonous miasma that deals <DT_VIRAL_COLOR>Viral Damage to enemies in range. Foes afflicted by spores are more susceptible to the mist."
+      }
+    ]
+  },
+  {
+    "name": "Saryn Prime",
+    "health": 365,
+    "shield": 270,
+    "armor": 315,
+    "power": 200,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Status Effects inflicted upon enemies last |DURATION|% longer.",
+    "abilities": [
+      {
+        "name": "Spores",
+        "description": "Inflict a target with a pox of <DT_CORROSIVE_COLOR>Corrosive spores. Spread spores to nearby enemies by destroying them or killing their host. The longer the Spore spreads, its damage will increase."
+      },
+      {
+        "name": "Molt",
+        "description": "Shedding her skin like a snake, Saryn leaves a decoy behind to draw fire from enemies."
+      },
+      {
+        "name": "Toxic Lash",
+        "description": "While active, attacks deal additional <DT_POISON_COLOR>Toxin Damage; this effect is doubled for Melee Strikes. Instantly burst spores when attacking afflicted enemies."
+      },
+      {
+        "name": "Miasma",
+        "description": "Release a poisonous miasma that deals <DT_VIRAL_COLOR>Viral Damage to enemies in range. Foes afflicted by spores are more susceptible to the mist."
+      }
+    ]
+  },
+  {
+    "name": "Sevagoth",
+    "health": 270,
+    "shield": 235,
+    "armor": 160,
+    "power": 140,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "vazarin",
+      "madurai"
+    ],
+    "aura": null,
+    "passiveDescription": "On death, become Sevagoth's Shadow and fight to resurrect him by collecting the souls needed to rebuild his tombstone. ",
+    "abilities": [
+      {
+        "name": "Reap",
+        "description": "Sevagoth's Shadow flies outward ravaging enemies in his path. Survivors are damaged by Death\u2019s Harvest over time. The souls of the dead fill the Death Well."
+      },
+      {
+        "name": "Sow",
+        "description": "Plant a death seed in nearby targets to drain their lifeforce. Reap what has been sown to detonate afflicted enemies, dealing a percentage of their health as radial damage. The souls of the dead fill the Death Well. "
+      },
+      {
+        "name": "Gloom",
+        "description": "Summon a radial pulse wave that ensnares and slows enemies, siphoning their lifeforce for the Death Well. Allies within the wave steal health with each attack. "
+      },
+      {
+        "name": "Exalted Shadow",
+        "description": "When the Death Well fills, Sevagoth's Shadow form is ready to be released. Tear the enemy asunder with a collection of melee-focused abilities. "
+      }
+    ]
+  },
+  {
+    "name": "Sevagoth Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 185,
+    "power": 175,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "vazarin",
+      "naramon",
+      "madurai"
+    ],
+    "aura": null,
+    "passiveDescription": "On death, become Sevagoth's Shadow and fight to resurrect him by collecting the souls needed to rebuild his tombstone. ",
+    "abilities": [
+      {
+        "name": "Reap",
+        "description": "Sevagoth's Shadow flies outward ravaging enemies in his path. Survivors are damaged by Death\u2019s Harvest over time. The souls of the dead fill the Death Well."
+      },
+      {
+        "name": "Sow",
+        "description": "Plant a death seed in nearby targets to drain their lifeforce. Reap what has been sown to detonate afflicted enemies, dealing a percentage of their health as radial damage. The souls of the dead fill the Death Well. "
+      },
+      {
+        "name": "Gloom",
+        "description": "Summon a radial pulse wave that ensnares and slows enemies, siphoning their lifeforce for the Death Well. Allies within the wave steal health with each attack. "
+      },
+      {
+        "name": "Exalted Shadow",
+        "description": "When the Death Well fills, Sevagoth's Shadow form is ready to be released. Tear the enemy asunder with a collection of melee-focused abilities. "
+      }
+    ]
+  },
+  {
+    "name": "Sirius & Orion",
+    "health": 475,
+    "shield": 355,
+    "armor": 160,
+    "power": 200,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "vazarin",
+      "madurai",
+      "aura"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Swapping between them grants |EFFICIENCY|% Ability Efficiency for the next |COUNT| casts.\n\nWhen below 50 energy, Sirius & Orion will steal energy from each other.",
+    "abilities": [
+      {
+        "name": "Coronal Ejection",
+        "description": "Hurl Sirius' Jade Light infused scythe, dealing <DT_FIRE_COLOR>Heat Damage while collecting any pickups in its path.\n\n(HOLD) Swap to Orion and use Gravitic Slash."
+      },
+      {
+        "name": "Jade Stars",
+        "description": "Sirius conjures Jade Light motes that slowly regenerate over time. Attacking enemies launches the motes, dealing <DT_FIRE_COLOR>Heat Damage and Status Effect.\n\n(HOLD) Swap to Orion and use Astral Shell."
+      },
+      {
+        "name": "Light's Sanctuary",
+        "description": "Sirius creates a well of light that heals and revives allies, while reducing incoming damage. The well slowly grows in size and power.\n\n(HOLD) Swap to Orion and use Event Horizon."
+      },
+      {
+        "name": "Celestial Clash",
+        "description": "Sirius & Orion take to the skies in a cosmic duel. Each attack consumes a Constellation Star to inflict colossal collateral <DT_EXPLOSION_COLOR>Blast damage. Match the star's color to the Warframes color to gain increased Critical Chance.\n\n|LEFT_ATTACK| Sirius attacks\n|RIGHT_ATTACK| Orion attacks\n\nGenerate Constellation Stars by using abilities. No more than two stars of the same color can be added in a row."
+      }
+    ]
+  },
+  {
+    "name": "Styanax",
+    "health": 270,
+    "shield": 825,
+    "armor": 265,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Styanax's critical chance increases with his shields and doubles for spearguns.",
+    "abilities": [
+      {
+        "name": "Axios Javelin",
+        "description": "Throw an Axios Javelin. When the javelin impales an enemy against a wall, surrounding enemies are pulled into the area and suffer a burst of damage."
+      },
+      {
+        "name": "Tharros Strike",
+        "description": "Summon Tharros, the shield of Styanax. Swing Tharros to repel enemies and reduce their shields and armor. Styanax regenerates health for every enemy struck."
+      },
+      {
+        "name": "Rally Point",
+        "description": "Draw enemy attention to Styanax. His resolve uplifts him and nearby allies, regenerating the squad's energy over time. Styanax and his allies also regenerate shields for every kill assist they contribute."
+      },
+      {
+        "name": "Final Stand",
+        "description": "Exude might and valor. Rise into the air and throw a barrage of Axios Javelins. The javelins deal damage to nearby enemies wherever they land. Direct hits to enemies deal greater damage."
+      }
+    ]
+  },
+  {
+    "name": "Styanax Prime",
+    "health": 270,
+    "shield": 925,
+    "armor": 265,
+    "power": 215,
+    "sprintSpeed": 1,
+    "polarities": [
+      "vazarin",
+      "naramon",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Styanax's critical chance increases with his shields and doubles for spearguns.",
+    "abilities": [
+      {
+        "name": "Axios Javelin",
+        "description": "Throw an Axios Javelin. When the javelin impales an enemy against a wall, surrounding enemies are pulled into the area and suffer a burst of damage."
+      },
+      {
+        "name": "Tharros Strike",
+        "description": "Summon Tharros, the shield of Styanax. Swing Tharros to repel enemies and reduce their shields and armor. Styanax regenerates health for every enemy struck."
+      },
+      {
+        "name": "Rally Point",
+        "description": "Draw enemy attention to Styanax. His resolve uplifts him and nearby allies, regenerating the squad's energy over time. Styanax and his allies also regenerate shields for every kill assist they contribute."
+      },
+      {
+        "name": "Final Stand",
+        "description": "Exude might and valor. Rise into the air and throw a barrage of Axios Javelins. The javelins deal damage to nearby enemies wherever they land. Direct hits to enemies deal greater damage."
+      }
+    ]
+  },
+  {
+    "name": "Temple",
+    "health": 405,
+    "shield": 225,
+    "armor": 325,
+    "power": 165,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Play abilities in sync with the Backbeat metronome to invigorate ability effects while increasing Ability Efficiency by |COST|%.",
+    "abilities": [
+      {
+        "name": "Pyrotechnics",
+        "description": "Blast targeted enemies with pillars of <DT_FIRE_COLOR>Heat Damage. \n\nBackbeat Timing: Ignite even more pillars. Increases the Duration and <DT_FIRE_COLOR>Heat Damage of Ripper's Wail when it deals damage."
+      },
+      {
+        "name": "Overdrive",
+        "description": "Drive loudspeakers into epic distortion to create a damaging wave of <DT_FIRE_COLOR>Heat Damage while also increasing vulnerability to Critical Chance. \n\nBackbeat Timing: Doubles Critical Chance. Increases the Duration and <DT_FIRE_COLOR>Heat Damage of Ripper\u2019s Wail when it deals damage."
+      },
+      {
+        "name": "Ripper's Wail",
+        "description": "Rip on the guitar to make Temple briefly invulnerable while healing them. Ally\u2019s weapons in <AFFINITY_SHARE>Affinity Range are lit-up with extra <DT_FIRE_COLOR>Heat Damage each time an ability is used on the Backbeat and successfully hits enemies.\n\nBackbeat Timing: Invulnerability lasts longer."
+      },
+      {
+        "name": "Exalted Solo",
+        "description": "Once a charge has been built up on the Backbeat metronome, set Lizzie aflame and torch enemies with <DT_FIRE_COLOR>Heat. While aimed, Lizzie blasts enemies with thunderous elemental sound waves, use ability controls to change the Elemental Damage type.\n\nBackbeat Timing: No Energy consumed."
+      }
+    ]
+  },
+  {
+    "name": "Titania",
+    "health": 270,
+    "shield": 270,
+    "armor": 105,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Titania generates Health for herself and nearby allies every time she casts an Ability.",
+    "abilities": [
+      {
+        "name": "Spellbind",
+        "description": "Enemies fumble their weapons as they are whisked into the air. Nearby allies become immune to Status Effects. Hold the ability to cast the immunity onto Titania."
+      },
+      {
+        "name": "Tribute",
+        "description": "Cycle through and extract one of the four Buffs when cast on an enemy. Thorns reduces incoming damage. Dust degrades enemy accuracy. Full Moon increases companion damage. Entangle slows enemies within range."
+      },
+      {
+        "name": "Lantern",
+        "description": "Create a swarm of razorflies that transform an enemy into an irresistible floating beacon, attracting witless comrades before exploding on command."
+      },
+      {
+        "name": "Razorwing",
+        "description": "Shrink down and take flight, while razorflies attack nearby enemies and amplify the damage they take."
+      }
+    ]
+  },
+  {
+    "name": "Titania Prime",
+    "health": 365,
+    "shield": 270,
+    "armor": 135,
+    "power": 215,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "madurai",
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Titania generates Health for herself and nearby allies every time she casts an Ability.",
+    "abilities": [
+      {
+        "name": "Spellbind",
+        "description": "Enemies fumble their weapons as they are whisked into the air. Nearby allies become immune to Status Effects. Hold the ability to cast the immunity onto Titania."
+      },
+      {
+        "name": "Tribute",
+        "description": "Cycle through and extract one of the four Buffs when cast on an enemy. Thorns reduces incoming damage. Dust degrades enemy accuracy. Full Moon increases companion damage. Entangle slows enemies within range."
+      },
+      {
+        "name": "Lantern",
+        "description": "Create a swarm of razorflies that transform an enemy into an irresistible floating beacon, attracting witless comrades before exploding on command."
+      },
+      {
+        "name": "Razorwing",
+        "description": "Shrink down and take flight, while razorflies attack nearby enemies and amplify the damage they take."
+      }
+    ]
+  },
+  {
+    "name": "Trinity",
+    "health": 270,
+    "shield": 270,
+    "armor": 105,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [
+      "vazarin",
+      "vazarin"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Allies in <AFFINITY_SHARE>Affinity Range gain |BUFF|% of Trinity's Max Energy as Health.",
+    "abilities": [
+      {
+        "name": "Well Of Life",
+        "description": "Create a well of life on an enemy who will absorb Status Effect damage intended for nearby allies. Allies gain additional Health when they attack the target. If allies die, enemies in the well of life die in their stead."
+      },
+      {
+        "name": "Energy Vampire",
+        "description": "Allies will gain energy over time when enemies are marked with Energy Vampire."
+      },
+      {
+        "name": "Link",
+        "description": "Any damage taken while Link is active will be channeled to a nearby enemy."
+      },
+      {
+        "name": "Blessing",
+        "description": "Restore the health and shields of allies within <AFFINITY_SHARE>Affinity Range while reducing the damage they take from enemies."
+      }
+    ]
+  },
+  {
+    "name": "Trinity Prime",
+    "health": 270,
+    "shield": 455,
+    "armor": 135,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "vazarin",
+      "vazarin",
+      "madurai",
+      "naramon"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Allies in <AFFINITY_SHARE>Affinity Range gain |BUFF|% of Trinity's Max Energy as Health.",
+    "abilities": [
+      {
+        "name": "Well Of Life",
+        "description": "Create a well of life on an enemy who will absorb Status Effect damage intended for nearby allies. Allies gain additional Health when they attack the target. If allies die, enemies in the well of life die in their stead."
+      },
+      {
+        "name": "Energy Vampire",
+        "description": "Allies will gain energy over time when enemies are marked with Energy Vampire."
+      },
+      {
+        "name": "Link",
+        "description": "Any damage taken while Link is active will be channeled to a nearby enemy."
+      },
+      {
+        "name": "Blessing",
+        "description": "Restore the health and shields of allies within <AFFINITY_SHARE>Affinity Range while reducing the damage they take from enemies."
+      }
+    ]
+  },
+  {
+    "name": "Uriel",
+    "health": 566,
+    "shield": 566,
+    "armor": 105,
+    "power": 100,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Uriel commands, empowers, and protects three unique demons.\n\nCATENACH: Snares and slows enemies chaining them together. Damage dealt to any target in the chain is inflicted on all snared enemies. (Unlocks with Infernalis)\n\nGULPHAGOR : Latches onto foes dealing damage over time. If killed, a circle of pain is spawned. (Unlocks with Remedium)\n\nVYTHELAS: Inscribes demonic runes upon fallen foes that add Fire Rate and <DT_FIRE_COLOR>Heat Damage when collected. (Unlocks with Demonium)",
+    "abilities": [
+      {
+        "name": "Infernalis",
+        "description": "Manifest an aura of flames inflicting <DT_FIRE_COLOR>Heat Damage and Status Effect on nearby enemies.\n\nTap Dodge while airborne to take flight as a flaming meteor of destruction."
+      },
+      {
+        "name": "Remedium",
+        "description": "Uriel heals himself and his demons. If his demons are dead, they are resurrected."
+      },
+      {
+        "name": "Demonium",
+        "description": "Uriel rips out the souls of his demons, draining their health, and sends them in search of new victims. Souls explode on contact with an enemy, rendering it vulnerable to Damage."
+      },
+      {
+        "name": "Brimstone",
+        "description": "Uriel and his demons create a growing ring of flaming brimstone. Charge the ability by utilizing demon abilities. Damage inflicted increases with each consecutive hit."
+      }
+    ]
+  },
+  {
+    "name": "Valkyr",
+    "health": 650,
+    "shield": 135,
+    "armor": 855,
+    "power": 100,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Valkyr accumulates Rage when hitting or killing enemies with melee weapons, increasing her Melee Damage up to |PERCENT|%. Taking fatal damage when the Rage meter is above |CONSUME|% consumes the meter, preventing death and granting |DURATION|s of invulnerability.",
+    "abilities": [
+      {
+        "name": "Rip Line",
+        "description": "Valkyr hurls forth a hook and pulls herself to whatever it hits. If it hits an enemy, nearby foes are pulled in as she unleashes a coordinated Melee attack."
+      },
+      {
+        "name": "Warcry",
+        "description": "Valkyr lets out a rallying cry that bolsters Armor and Attack Speed for allies while in <AFFINITY_SHARE>Affinity Range."
+      },
+      {
+        "name": "Paralysis",
+        "description": "Unleash a damaging blast, slowing its victims while increasing their Melee Damage Vulnerability."
+      },
+      {
+        "name": "Hysteria",
+        "description": "Valkyr bares her deadly claws, unleashing devastating attacks that also heal her. Valkyr becomes immune to Status Effects and her Armor bonus from Warcry is multiplied while using the claws."
+      }
+    ]
+  },
+  {
+    "name": "Valkyr Prime",
+    "health": 650,
+    "shield": 135,
+    "armor": 1000,
+    "power": 175,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Valkyr accumulates Rage when hitting or killing enemies with melee weapons, increasing her Melee Damage up to |PERCENT|%. Taking fatal damage when the Rage meter is above |CONSUME|% consumes the meter, preventing death and granting |DURATION|s of invulnerability.",
+    "abilities": [
+      {
+        "name": "Rip Line",
+        "description": "Valkyr hurls forth a hook and pulls herself to whatever it hits. If it hits an enemy, nearby foes are pulled in as she unleashes a coordinated Melee attack."
+      },
+      {
+        "name": "Warcry",
+        "description": "Valkyr lets out a rallying cry that bolsters Armor and Attack Speed for allies while in <AFFINITY_SHARE>Affinity Range."
+      },
+      {
+        "name": "Paralysis",
+        "description": "Unleash a damaging blast, slowing its victims while increasing their Melee Damage Vulnerability."
+      },
+      {
+        "name": "Hysteria",
+        "description": "Valkyr bares her deadly claws, unleashing devastating attacks that also heal her. Valkyr becomes immune to Status Effects and her Armor bonus from Warcry is multiplied while using the claws."
+      }
+    ]
+  },
+  {
+    "name": "Vauban",
+    "health": 270,
+    "shield": 180,
+    "armor": 160,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Deal x|DAMAGE| Damage to incapacitated enemies.",
+    "abilities": [
+      {
+        "name": "Tesla Nervos",
+        "description": "Deploy a roller drone that attaches itself to enemies and delivers bursts of arcing <DT_ELECTRICITY_COLOR> Electricity Damage to anything in the immediate area."
+      },
+      {
+        "name": "Minelayer",
+        "description": "Control the battlefield with masterful mines. Vauban's Tether-Flechette orb immobilizes and draws in enemies while launching deadly nails in all directions.\n\nHOLD to launch a Vector-Overdrive pad that accelerates foes and allies alike in the pad's direction, increasing ally Movement Speed and Weapon Damage."
+      },
+      {
+        "name": "Photon Strike",
+        "description": "Drop a targeting beacon that calls in a devastating laser artillery strike. Deals doubled damage to enemies with Overguard."
+      },
+      {
+        "name": "Bastille",
+        "description": "Erect a containment field to capture enemies and suspend them in stasis, stripping their armor and granting it to Vauban and any allies within Bastille's field.\n\nHOLD to collapse all Bastilles into a single damaging vortex."
+      }
+    ]
+  },
+  {
+    "name": "Vauban Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 210,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Deal x|DAMAGE| Damage to incapacitated enemies.",
+    "abilities": [
+      {
+        "name": "Tesla Nervos",
+        "description": "Deploy a roller drone that attaches itself to enemies and delivers bursts of arcing <DT_ELECTRICITY_COLOR> Electricity Damage to anything in the immediate area."
+      },
+      {
+        "name": "Minelayer",
+        "description": "Control the battlefield with masterful mines. Vauban's Tether-Flechette orb immobilizes and draws in enemies while launching deadly nails in all directions.\n\nHOLD to launch a Vector-Overdrive pad that accelerates foes and allies alike in the pad's direction, increasing ally Movement Speed and Weapon Damage."
+      },
+      {
+        "name": "Photon Strike",
+        "description": "Drop a targeting beacon that calls in a devastating laser artillery strike. Deals doubled damage to enemies with Overguard."
+      },
+      {
+        "name": "Bastille",
+        "description": "Erect a containment field to capture enemies and suspend them in stasis, stripping their armor and granting it to Vauban and any allies within Bastille's field.\n\nHOLD to collapse all Bastilles into a single damaging vortex."
+      }
+    ]
+  },
+  {
+    "name": "Voidrig",
+    "health": 1400,
+    "shield": 850,
+    "armor": 385,
+    "power": 175,
+    "sprintSpeed": 1,
+    "polarities": [],
+    "aura": null,
+    "passiveDescription": null,
+    "abilities": [
+      {
+        "name": "Necraweb",
+        "description": "Hurl a canister of graviton fluids to create a wide mire that will significantly slow enemies traveling across it. Alternatively, the canister can be shot in mid-air to create a fiery conflagration."
+      },
+      {
+        "name": "Storm Shroud",
+        "description": "Swathe the Necramech in a powerful electrical field that greatly enhances survivability in close combat. Enemies that strike the shroud will suffer for their impudence."
+      },
+      {
+        "name": "Gravemines",
+        "description": "Launch a pattern of charged mines all around you. Each mine detonates in a violent blast when touched, damaging enemies in a three-meter radius."
+      },
+      {
+        "name": "Guard Mode",
+        "description": "Take a stationary stance to deploy maximum firepower and gain increased structural integrity for a time."
+      }
+    ]
+  },
+  {
+    "name": "Volt",
+    "health": 270,
+    "shield": 455,
+    "armor": 105,
+    "power": 100,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Grounded movement generates an electrical charge building up |DAMAGE| Damage per meter that is unleashed with the next attack.",
+    "abilities": [
+      {
+        "name": "Shock",
+        "description": "Launch a voltaic projectile that stuns and damages its target. A chain of electricity extends from the target to shock nearby enemies."
+      },
+      {
+        "name": "Speed",
+        "description": "Embody an electric current. Volt and his allies receive a brief movement speed boost and a reload speed buff."
+      },
+      {
+        "name": "Electric Shield",
+        "description": "Volt deploys an electric shield that blocks enemy fire and adds <DT_ELECTRICITY_COLOR>Electricity Damage to projectiles.\n \nHOLD to equip the shield for mobile cover."
+      },
+      {
+        "name": "Discharge",
+        "description": "Volt discharges the electricity that courses through him. The shockwave paralyzes and damages nearby enemies. Enemies on the edge of the shockwave are stunned."
+      }
+    ]
+  },
+  {
+    "name": "Volt Prime",
+    "health": 270,
+    "shield": 455,
+    "armor": 135,
+    "power": 200,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "madurai",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Grounded movement generates an electrical charge building up |DAMAGE| Damage per meter that is unleashed with the next attack.",
+    "abilities": [
+      {
+        "name": "Shock",
+        "description": "Launch a voltaic projectile that stuns and damages its target. A chain of electricity extends from the target to shock nearby enemies."
+      },
+      {
+        "name": "Speed",
+        "description": "Embody an electric current. Volt and his allies receive a brief movement speed boost and a reload speed buff."
+      },
+      {
+        "name": "Electric Shield",
+        "description": "Volt deploys an electric shield that blocks enemy fire and adds <DT_ELECTRICITY_COLOR>Electricity Damage to projectiles.\n \nHOLD to equip the shield for mobile cover."
+      },
+      {
+        "name": "Discharge",
+        "description": "Volt discharges the electricity that courses through him. The shockwave paralyzes and damages nearby enemies. Enemies on the edge of the shockwave are stunned."
+      }
+    ]
+  },
+  {
+    "name": "Voruna",
+    "health": 455,
+    "shield": 270,
+    "armor": 200,
+    "power": 100,
+    "sprintSpeed": 0.94999999,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Voruna never fights alone. In mission, hold Abilities to call upon each wolf\u2019s unique Passive power.",
+    "abilities": [
+      {
+        "name": "Shroud Of Dynar",
+        "description": "(TAP) Dynar shrouds Voruna with invisibility and accelerates her speed. Invisibility ends when Voruna attacks. For a short time after invisibility ends, melee attacks have increased Critical Damage, Status Chance, Critical Chance and inflict <DT_SLASH_COLOR>Slash Status Effects. Melee kill an enemy during this time to extend the melee buff once per cast.\n\n(HOLD) Dynar guards Voruna, increasing her Parkour Velocity."
+      },
+      {
+        "name": "Fangs Of Raksh",
+        "description": "(TAP) Raksh's fangs tear into your enemies. 5 random Status Effects are applied at 10 Stacks each on an enemy. On target's death, spread the Status Effects to other nearby enemies.\n\n(HOLD) Raksh guards Voruna with Status Effect resistance."
+      },
+      {
+        "name": "Lycath's Hunt",
+        "description": "(TAP) Lycath hunts to sustain the pack. Enemies killed by melee attacks drop health orbs and enemies killed by headshots drop energy orbs. Increase the duration of Lycath\u2019s hunt by killing enemies affected by 5 or more Status Effects.\n\n(HOLD) Lycath guards Voruna with increased Heavy Attack efficiency."
+      },
+      {
+        "name": "Ulfrun's Descent",
+        "description": "(TAP) Voruna drops to all fours and prepares 5 brutal charges that lock onto enemies. Ulfrun, the most powerful wolf, leads the attack as Voruna dashes toward her target. The pack deals increased damage to targets and nearby enemies that are inflicted by Status Effects. Lethal attacks double the damage of Voruna's remaining charges.\n\n(HOLD) Ulfrun guards Voruna. If Voruna falls during this time, Ulfrun dies in her place."
+      }
+    ]
+  },
+  {
+    "name": "Voruna Prime",
+    "health": 455,
+    "shield": 270,
+    "armor": 265,
+    "power": 130,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "madurai",
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Voruna never fights alone. In mission, hold Abilities to call upon each wolf\u2019s unique Passive power.",
+    "abilities": [
+      {
+        "name": "Shroud Of Dynar",
+        "description": "(TAP) Dynar shrouds Voruna with invisibility and accelerates her speed. Invisibility ends when Voruna attacks. For a short time after invisibility ends, melee attacks have increased Critical Damage, Status Chance, Critical Chance and inflict <DT_SLASH_COLOR>Slash Status Effects. Melee kill an enemy during this time to extend the melee buff once per cast.\n\n(HOLD) Dynar guards Voruna, increasing her Parkour Velocity."
+      },
+      {
+        "name": "Fangs Of Raksh",
+        "description": "(TAP) Raksh's fangs tear into your enemies. 5 random Status Effects are applied at 10 Stacks each on an enemy. On target's death, spread the Status Effects to other nearby enemies.\n\n(HOLD) Raksh guards Voruna with Status Effect resistance."
+      },
+      {
+        "name": "Lycath's Hunt",
+        "description": "(TAP) Lycath hunts to sustain the pack. Enemies killed by melee attacks drop health orbs and enemies killed by headshots drop energy orbs. Increase the duration of Lycath\u2019s hunt by killing enemies affected by 5 or more Status Effects.\n\n(HOLD) Lycath guards Voruna with increased Heavy Attack efficiency."
+      },
+      {
+        "name": "Ulfrun's Descent",
+        "description": "(TAP) Voruna drops to all fours and prepares 5 brutal charges that lock onto enemies. Ulfrun, the most powerful wolf, leads the attack as Voruna dashes toward her target. The pack deals increased damage to targets and nearby enemies that are inflicted by Status Effects. Lethal attacks double the damage of Voruna's remaining charges.\n\n(HOLD) Ulfrun guards Voruna. If Voruna falls during this time, Ulfrun dies in her place."
+      }
+    ]
+  },
+  {
+    "name": "Wisp",
+    "health": 270,
+    "shield": 180,
+    "armor": 185,
+    "power": 200,
+    "sprintSpeed": 1.2,
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Flowing between dimensions, Wisp becomes invisible to enemies while in the air. ",
+    "abilities": [
+      {
+        "name": "Reservoirs",
+        "description": "Choose and summon a Reservoir filled with Motes that attach to and aid Wisp and her allies. Haste Mote grants increased movement and attack speed. Vitality Mote increases maximum health and heals over time. Shock Mote stuns nearby enemies."
+      },
+      {
+        "name": "Wil-O-Wisp",
+        "description": "Cast forward a spectral image of Wisp to confuse and distract enemies. Reactivate to travel to its position. Hold to have the image travel faster and teleport to its position on release. "
+      },
+      {
+        "name": "Breach Surge",
+        "description": "Open a dimensional breach to overwhelm nearby enemies and cause them to release aggressive Surge sparks when damaged.\nWisp may also target a Reservoir to teleport to it and double the range of the surge."
+      },
+      {
+        "name": "Sol Gate",
+        "description": "Open a portal to the sun to irradiate enemies with a devastating beam of pure solar plasma. Hold fire to double Damage at the cost of increased energy consumption. For the duration of an attack enemies damaged by Sol Gate are increasingly more vulnerable to it."
+      }
+    ]
+  },
+  {
+    "name": "Wisp Prime",
+    "health": 270,
+    "shield": 270,
+    "armor": 210,
+    "power": 200,
+    "sprintSpeed": 1.25,
+    "polarities": [
+      "madurai",
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "Flowing between dimensions, Wisp becomes invisible to enemies while in the air. ",
+    "abilities": [
+      {
+        "name": "Reservoirs",
+        "description": "Choose and summon a Reservoir filled with Motes that attach to and aid Wisp and her allies. Haste Mote grants increased movement and attack speed. Vitality Mote increases maximum health and heals over time. Shock Mote stuns nearby enemies."
+      },
+      {
+        "name": "Wil-O-Wisp",
+        "description": "Cast forward a spectral image of Wisp to confuse and distract enemies. Reactivate to travel to its position. Hold to have the image travel faster and teleport to its position on release. "
+      },
+      {
+        "name": "Breach Surge",
+        "description": "Open a dimensional breach to overwhelm nearby enemies and cause them to release aggressive Surge sparks when damaged.\nWisp may also target a Reservoir to teleport to it and double the range of the surge."
+      },
+      {
+        "name": "Sol Gate",
+        "description": "Open a portal to the sun to irradiate enemies with a devastating beam of pure solar plasma. Hold fire to double Damage at the cost of increased energy consumption. For the duration of an attack enemies damaged by Sol Gate are increasingly more vulnerable to it."
+      }
+    ]
+  },
+  {
+    "name": "Wukong",
+    "health": 455,
+    "shield": 270,
+    "armor": 265,
+    "power": 130,
+    "sprintSpeed": 1,
+    "polarities": [
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "After taking fatal damage Wukong automatically uses one of his mastered survival techniques. These techniques can only be invoked three times per mission.",
+    "abilities": [
+      {
+        "name": "Celestial Twin",
+        "description": "Shedding part of himself, Wukong creates a twin to fight by his side. Attack at range and the twin will melee, pull a blade and the twin will lay down covering fire.\nUse again to command the twin to attack a target with increased damage."
+      },
+      {
+        "name": "Cloud Walker",
+        "description": "Evaporate into a cloud of mist and float through the battlefield, dazing any enemies encountered, while healing Wukong and his twin."
+      },
+      {
+        "name": "Defy",
+        "description": "Wukong and his twin become invulnerable and defy enemies to attack. All damage is captured, stored, and dealt back in a single furious strike of Wukong's staff.\nBonus Armor is then granted relative to the damage captured."
+      },
+      {
+        "name": "Primal Fury",
+        "description": "Summon the iron staff and unleash fury."
+      }
+    ]
+  },
+  {
+    "name": "Wukong Prime",
+    "health": 455,
+    "shield": 345,
+    "armor": 290,
+    "power": 145,
+    "sprintSpeed": 1.05,
+    "polarities": [
+      "naramon",
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "After taking fatal damage Wukong automatically uses one of his mastered survival techniques. These techniques can only be invoked three times per mission.",
+    "abilities": [
+      {
+        "name": "Celestial Twin",
+        "description": "Shedding part of himself, Wukong creates a twin to fight by his side. Attack at range and the twin will melee, pull a blade and the twin will lay down covering fire.\nUse again to command the twin to attack a target with increased damage."
+      },
+      {
+        "name": "Cloud Walker",
+        "description": "Evaporate into a cloud of mist and float through the battlefield, dazing any enemies encountered, while healing Wukong and his twin."
+      },
+      {
+        "name": "Defy",
+        "description": "Wukong and his twin become invulnerable and defy enemies to attack. All damage is captured, stored, and dealt back in a single furious strike of Wukong's staff.\nBonus Armor is then granted relative to the damage captured."
+      },
+      {
+        "name": "Primal Fury",
+        "description": "Summon the iron staff and unleash fury."
+      }
+    ]
+  },
+  {
+    "name": "Xaku",
+    "health": 269,
+    "shield": 239,
+    "armor": 146,
+    "power": 160,
+    "sprintSpeed": 1.02,
+    "polarities": [
+      "vazarin",
+      "vazarin"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "|CHANCE|% Damage Reduction on AOE attacks and chance to avoid incoming weapon damage.",
+    "abilities": [
+      {
+        "name": "Xata's Whisper",
+        "description": "Wield <DT_RADIANT_COLOR>Void Damage for all attacks from equipped weapons when activated."
+      },
+      {
+        "name": "Grasp Of Lohk",
+        "description": "Void Tendrils steal weapons from nearby enemies to use as your own floating, auto-targeting armament. Damage output increases based on enemy level. The number of weapons grabbed also determines the damage multiplier for The Lost: Deny's Void beam."
+      },
+      {
+        "name": "The Lost",
+        "description": "Cycle through a trio of lost Warframe powers. Accuse manifests a Void fissure to corrupt enemies into allies. Gaze grasps targets in Void tendrils that capture damage and inflict it when the target is released. Deny annihilates with a beam of Void energy, wiping Sentient resistances."
+      },
+      {
+        "name": "The Vast Untime",
+        "description": "Temporarily shed the outer pieces of Xaku in a destructive blast, then stalk the battlefield in a new, swifter skeletal form. Enemies damaged by the body shrapnel are rendered weaker to <DT_RADIANT_COLOR>Void Damage. Xaku's other active abilities' duration is frozen in time and resumes once The Vast Untime expires."
+      }
+    ]
+  },
+  {
+    "name": "Xaku Prime",
+    "health": 269,
+    "shield": 263,
+    "armor": 167,
+    "power": 181,
+    "sprintSpeed": 1.0700001,
+    "polarities": [
+      "vazarin",
+      "vazarin",
+      "madurai"
+    ],
+    "aura": "naramon",
+    "passiveDescription": "|CHANCE|% Damage Reduction on AOE attacks and chance to avoid incoming weapon damage.",
+    "abilities": [
+      {
+        "name": "Xata's Whisper",
+        "description": "Wield <DT_RADIANT_COLOR>Void Damage for all attacks from equipped weapons when activated."
+      },
+      {
+        "name": "Grasp Of Lohk",
+        "description": "Void Tendrils steal weapons from nearby enemies to use as your own floating, auto-targeting armament. Damage output increases based on enemy level. The number of weapons grabbed also determines the damage multiplier for The Lost: Deny's Void beam."
+      },
+      {
+        "name": "The Lost",
+        "description": "Cycle through a trio of lost Warframe powers. Accuse manifests a Void fissure to corrupt enemies into allies. Gaze grasps targets in Void tendrils that capture damage and inflict it when the target is released. Deny annihilates with a beam of Void energy, wiping Sentient resistances."
+      },
+      {
+        "name": "The Vast Untime",
+        "description": "Temporarily shed the outer pieces of Xaku in a destructive blast, then stalk the battlefield in a new, swifter skeletal form. Enemies damaged by the body shrapnel are rendered weaker to <DT_RADIANT_COLOR>Void Damage. Xaku's other active abilities' duration is frozen in time and resumes once The Vast Untime expires."
+      }
+    ]
+  },
+  {
+    "name": "Yareli",
+    "health": 270,
+    "shield": 455,
+    "armor": 105,
+    "power": 200,
+    "sprintSpeed": 1,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Yareli gains +|CHANCE|% Critical Chance for Secondary weapons when she has been moving for at least |TIME|s.",
+    "abilities": [
+      {
+        "name": "Sea Snares",
+        "description": "Form five water globules that seek out enemies and expand on contact, simultaneously damaging and immobilizing their victims.\nEnemies hit by the globules take increased damage from all sources."
+      },
+      {
+        "name": "Merulina",
+        "description": "Summon Merulina, a rideable creature of the waves, and the inspiration for K-Driving. Merulina protects Yareli by absorbing a large portion of incoming damage."
+      },
+      {
+        "name": "Aquablades",
+        "description": "Tear through foes with a trio of orbiting aquatic blades."
+      },
+      {
+        "name": "Riptide",
+        "description": "Drag enemies into a crushing maelstrom and then blow them away in a watery burst. Each enemy trapped in the vortex increases the burst's damage."
+      }
+    ]
+  },
+  {
+    "name": "Yareli Prime",
+    "health": 270,
+    "shield": 550,
+    "armor": 105,
+    "power": 215,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "naramon",
+      "vazarin"
+    ],
+    "aura": "madurai",
+    "passiveDescription": "Yareli gains +|CHANCE|% Critical Chance for Secondary weapons when she has been moving for at least |TIME|s.",
+    "abilities": [
+      {
+        "name": "Sea Snares",
+        "description": "Form five water globules that seek out enemies and expand on contact, simultaneously damaging and immobilizing their victims.\nEnemies hit by the globules take increased damage from all sources."
+      },
+      {
+        "name": "Merulina",
+        "description": "Summon Merulina, a rideable creature of the waves, and the inspiration for K-Driving. Merulina protects Yareli by absorbing a large portion of incoming damage."
+      },
+      {
+        "name": "Aquablades",
+        "description": "Tear through foes with a trio of orbiting aquatic blades."
+      },
+      {
+        "name": "Riptide",
+        "description": "Drag enemies into a crushing maelstrom and then blow them away in a watery burst. Each enemy trapped in the vortex increases the burst's damage."
+      }
+    ]
+  },
+  {
+    "name": "Zephyr",
+    "health": 455,
+    "shield": 455,
+    "armor": 105,
+    "power": 100,
+    "sprintSpeed": 1.1,
+    "polarities": [
+      "madurai",
+      "naramon"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Zephyr moves faster and falls slower while airborne. Also gain |CRIT|% Critical Hit chance with weapons while airborne.",
+    "abilities": [
+      {
+        "name": "Tail Wind",
+        "description": "Hold while airborne to hover Zephyr with reduced movement. From the air, tap to dash forward, or aim down to dive bomb enemies below."
+      },
+      {
+        "name": "Airburst",
+        "description": "Launch a burst of massively dense air. Hold to send enemies flying, tap to pull them toward the burst. Damage increases per enemy hit."
+      },
+      {
+        "name": "Turbulence",
+        "description": "Creates a wind shield around Zephyr, redirecting all incoming projectiles."
+      },
+      {
+        "name": "Tornado",
+        "description": "Create deadly tornadoes that seek out and engulf enemies. Tornadoes deal the elemental Damage Type they absorb the most. Shoot engulfed enemies to inflict extra damage. Hold for stationary tornadoes or tap for wandering ones."
+      }
+    ]
+  },
+  {
+    "name": "Zephyr Prime",
+    "health": 455,
+    "shield": 455,
+    "armor": 135,
+    "power": 175,
+    "sprintSpeed": 1.15,
+    "polarities": [
+      "madurai",
+      "madurai",
+      "vazarin",
+      "naramon"
+    ],
+    "aura": "vazarin",
+    "passiveDescription": "Zephyr moves faster and falls slower while airborne. Also gain |CRIT|% Critical Hit chance with weapons while airborne.",
+    "abilities": [
+      {
+        "name": "Tail Wind",
+        "description": "Hold while airborne to hover Zephyr with reduced movement. From the air, tap to dash forward, or aim down to dive bomb enemies below."
+      },
+      {
+        "name": "Airburst",
+        "description": "Launch a burst of massively dense air. Hold to send enemies flying, tap to pull them toward the burst. Damage increases per enemy hit."
+      },
+      {
+        "name": "Turbulence",
+        "description": "Creates a wind shield around Zephyr, redirecting all incoming projectiles."
+      },
+      {
+        "name": "Tornado",
+        "description": "Create deadly tornadoes that seek out and engulf enemies. Tornadoes deal the elemental Damage Type they absorb the most. Shoot engulfed enemies to inflict extra damage. Hold for stationary tornadoes or tap for wandering ones."
+      }
+    ]
+  }
+]

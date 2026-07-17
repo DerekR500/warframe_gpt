@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ frame.name }} — WarframeGPT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script>
+    /* re-apply saved theme before first paint (avoids dark→light flash).
+       class goes on <html> because <body> doesn't exist yet in <head> */
+    if (localStorage.getItem("theme") === "light") document.documentElement.classList.add("light");
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">Warframe<span>GPT</span></div>
+
+    <div class="result-head">
+      <div>
+        <div class="frame-name">{{ frame.name }}</div>
+        <div class="frame-sub">{{ tier|capitalize }} tier · aura polarity {{ frame.aura or "none" }}</div>
+      </div>
+      <!-- in-game style capacity readout; turns red if over capacity -->
+      <div class="capacity {{ 'over' if not cap.fits else '' }}">
+        <div class="nums"><span class="used">{{ cap.used }}</span><span class="total">/{{ cap.total }}</span></div>
+        <div class="note">
+          {% if cap.fits %}{{ cap.remaining }} capacity left{% else %}over by {{ cap.over_by }} · Forma required{% endif %}
+        </div>
+      </div>
+    </div>
+
+    <!-- macro to render one mod card, colored by its polarity -->
+    {% macro modcard(m) %}
+      <div class="mod p-{{ m.polarity }}">
+        <span class="drain">{{ m.drain }}</span>
+        <div class="mod-name">{{ m.name }}</div>
+        <div class="mod-pol">{{ m.polarity }}</div>
+        <div class="mod-effect">{{ m.effect }}</div>
+      </div>
+    {% endmacro %}
+
+    <!-- special slots: centered pair above the main grid, like the in-game arsenal -->
+    <div class="slot-label special-label">Aura{% if exilus %} / Exilus{% endif %}</div>
+    <div class="special-row">
+      {{ modcard(aura) }}
+      {% if exilus %}{{ modcard(exilus) }}{% endif %}
+    </div>
+
+    <div class="slot-label">Mods</div>
+    <div class="grid">
+      {% for m in mods %}{{ modcard(m) }}{% endfor %}
+    </div>
+
+    <div class="reasoning">
+      <h3>Why this build</h3>
+      {{ reasoning }}
+    </div>
+
+    <a class="back" href="{{ url_for('home') }}">← Build another</a>
+  </div>
+
+  <!-- fixed corner toggle; ☀ = switch to light, ☾ = switch to dark -->
+  <button class="theme-toggle" type="button" aria-label="Toggle light theme"></button>
+  <script>
+    const themeBtn = document.querySelector(".theme-toggle");
+    const rootEl = document.documentElement;
+    function syncThemeBtn() { themeBtn.textContent = rootEl.classList.contains("light") ? "☾" : "☀"; }
+    themeBtn.addEventListener("click", () => {
+      rootEl.classList.toggle("light");
+      localStorage.setItem("theme", rootEl.classList.contains("light") ? "light" : "dark");  // survives navigation
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+  </script>
+</body>
+</html>

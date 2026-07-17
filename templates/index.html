@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">   <!-- so mod effect text with curly quotes renders right -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WarframeGPT — AI Build Advisor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script>
+    /* re-apply saved theme before first paint (avoids dark→light flash).
+       class goes on <html> because <body> doesn't exist yet in <head> */
+    if (localStorage.getItem("theme") === "light") document.documentElement.classList.add("light");
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">Warframe<span>GPT</span></div>
+    <div class="tagline">AI-assisted mod build recommendations, grounded in real game data</div>
+
+    {% if error %}<div class="error">{{ error }}</div>{% endif %}
+
+    <!-- the form POSTs to /build; the server runs the AI + capacity math -->
+    <form class="card" method="POST" action="{{ url_for('build') }}">
+      <label for="frame">Warframe</label>
+      <select id="frame" name="frame" required>
+        <option value="" disabled selected>Select a frame…</option>
+        {% for f in frames %}<option value="{{ f }}">{{ f }}</option>{% endfor %}
+      </select>
+
+      <label for="tier">Experience tier</label>
+      <select id="tier" name="tier" required>
+        {% for t in tiers %}<option value="{{ t }}">{{ t|capitalize }}</option>{% endfor %}
+      </select>
+
+      <label for="goal">Build goal</label>
+      <textarea id="goal" name="goal" required
+        placeholder="e.g. tanky survivability build for Steel Path endurance"></textarea>
+
+      <button class="btn" type="submit">Generate build</button>
+    </form>
+  </div>
+
+  <!-- fixed corner toggle; ☀ = switch to light, ☾ = switch to dark -->
+  <button class="theme-toggle" type="button" aria-label="Toggle light theme"></button>
+  <script>
+    const themeBtn = document.querySelector(".theme-toggle");
+    const rootEl = document.documentElement;
+    function syncThemeBtn() { themeBtn.textContent = rootEl.classList.contains("light") ? "☾" : "☀"; }
+    themeBtn.addEventListener("click", () => {
+      rootEl.classList.toggle("light");
+      localStorage.setItem("theme", rootEl.classList.contains("light") ? "light" : "dark");  // survives navigation
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+  </script>
+</body>
+</html>

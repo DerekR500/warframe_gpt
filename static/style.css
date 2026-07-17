@@ -1,0 +1,238 @@
+/* WarframeGPT — arsenal-inspired styling.
+   Palette + type grounded in the in-game Orokin arsenal UI, not a generic dark theme. */
+
+:root {
+  --bg:        #080b11;   /* deep space black */
+  --glow:      #10202e;   /* radial glow behind page */
+  --panel:     #0f1721;   /* arsenal panel */
+  --panel-2:   #131d29;   /* raised card */
+  --line:      #22303f;   /* hairline borders */
+  --gold:      #cbb26a;   /* Orokin gold accent */
+  --cyan:      #45c8d8;   /* energy cyan */
+  --text:      #c2ccd6;   /* primary text */
+  --muted:     #6f7d8b;   /* labels / captions */
+  --input-bg:  #0a1119;   /* form field wells */
+  --btn-text:  #0a0e14;   /* text on gold buttons */
+  --btn-hover: #ddc57e;   /* gold button hover */
+  --error-bg:  #1a1113;
+  --error-text:#e6b7ae;
+  /* polarity accent colors */
+  --p-madurai: #e0533a;
+  --p-vazarin: #4a90d9;
+  --p-naramon: #9aa6b2;
+  --p-umbra:   #e6d7a2;
+  --p-zenurik: #d9c94a;
+  --p-penjaga: #58c98a;
+  --p-unairu:  #b06fd0;
+}
+
+/* light theme: same variables, softer values. the head script / toggle
+   put .light on <html>, so every element re-themes with zero extra rules.
+   muted parchment greys, no pure white; accents darkened to stay readable */
+:root.light {
+  --bg:        #d8dae0;
+  --glow:      #e7e4da;
+  --panel:     #e4e2dc;
+  --panel-2:   #eae8e1;
+  --line:      #b9b4a7;
+  --gold:      #8a6f2f;
+  --cyan:      #17808f;
+  --text:      #2a2f36;
+  --muted:     #5c6570;
+  --input-bg:  #efede6;
+  --btn-text:  #f2efe6;
+  --btn-hover: #a1873e;
+  --error-bg:  #ead6d0;
+  --error-text:#8c3a2a;
+  --p-madurai: #c23a22;
+  --p-vazarin: #2f6faf;
+  --p-naramon: #6b7684;
+  --p-umbra:   #9a8747;
+  --p-zenurik: #a08e1e;
+  --p-penjaga: #2f9c63;
+  --p-unairu:  #8a4faa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, var(--glow) 0%, var(--bg) 60%);
+  color: var(--text);
+  font-family: "Rajdhani", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.4;
+  min-height: 100vh;
+}
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 40px 20px 80px; }
+
+/* --- header --- */
+.brand {
+  font-weight: 700;
+  font-size: 30px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.brand span { color: var(--cyan); }
+.tagline { color: var(--muted); letter-spacing: 1px; margin-top: 2px; }
+
+/* --- form --- */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 28px;
+  margin-top: 28px;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+}
+label {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+  color: var(--muted);
+  margin: 18px 0 6px;
+}
+select, textarea {
+  width: 100%;
+  background: var(--input-bg);
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 11px 12px;
+  font-family: inherit;
+  font-size: 16px;
+}
+select:focus, textarea:focus { outline: 2px solid var(--cyan); border-color: var(--cyan); }
+textarea { resize: vertical; min-height: 84px; }
+
+.btn {
+  margin-top: 24px;
+  width: 100%;
+  background: var(--gold);
+  color: var(--btn-text);
+  border: none;
+  padding: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  cursor: pointer;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+}
+.btn:hover { background: var(--btn-hover); }
+
+.error {
+  border-left: 3px solid var(--p-madurai);
+  background: var(--error-bg);
+  padding: 12px 14px;
+  margin-top: 20px;
+  color: var(--error-text);
+}
+
+/* --- result header + capacity readout --- */
+.result-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 16px;
+  margin-top: 28px;
+}
+.frame-name { font-size: 28px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+.frame-sub { color: var(--muted); letter-spacing: 1px; font-size: 14px; }
+
+.capacity {
+  text-align: right;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 8px 16px;
+  min-width: 150px;
+}
+.capacity .nums { font-size: 26px; font-weight: 700; }
+.capacity .used { color: var(--cyan); }
+.capacity .total { color: var(--gold); }
+.capacity.over .used { color: var(--p-madurai); }
+.capacity .note { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+
+/* --- mod grid --- */
+.slot-label {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 26px 0 10px;
+}
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+
+/* aura + exilus: centered pair above the main grid */
+.special-label { text-align: center; }
+.special-row { display: flex; justify-content: center; gap: 12px; }
+.special-row .mod { flex: 0 1 calc(25% - 9px); }   /* match 4-col grid card width */
+
+.mod {
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);      /* polarity color set below */
+  padding: 12px;
+  position: relative;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+  transition: transform 0.18s ease;   /* smooth hover grow */
+}
+.mod:hover { transform: scale(1.1); z-index: 1; }   /* z-index: grow over neighbors */
+.mod .drain {
+  position: absolute; top: 8px; right: 10px;
+  font-weight: 700; color: var(--gold); font-size: 15px;
+}
+.mod .mod-name { font-weight: 600; letter-spacing: 0.5px; padding-right: 26px; }
+.mod .mod-pol { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-top: 2px; }
+.mod .mod-effect { font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.3; }
+
+/* polarity accents (top border) */
+.p-madurai { border-top-color: var(--p-madurai); }
+.p-vazarin { border-top-color: var(--p-vazarin); }
+.p-naramon { border-top-color: var(--p-naramon); }
+.p-umbra   { border-top-color: var(--p-umbra); }
+.p-zenurik { border-top-color: var(--p-zenurik); }
+.p-penjaga { border-top-color: var(--p-penjaga); }
+.p-unairu  { border-top-color: var(--p-unairu); }
+
+/* --- reasoning --- */
+.reasoning {
+  margin-top: 30px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--cyan);
+  padding: 18px 20px;
+  line-height: 1.55;
+}
+.reasoning h3 { margin: 0 0 8px; letter-spacing: 2px; text-transform: uppercase; font-size: 13px; color: var(--cyan); }
+
+.back { display: inline-block; margin-top: 26px; color: var(--muted); text-decoration: none; letter-spacing: 1px; }
+.back:hover { color: var(--cyan); }
+
+/* --- theme toggle (fixed, bottom-right) --- */
+.theme-toggle {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  background: var(--panel);
+  color: var(--gold);
+  border: 1px solid var(--line);
+  padding: 7px 12px;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+}
+.theme-toggle:hover { color: var(--cyan); border-color: var(--cyan); }
+
+@media (max-width: 680px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .special-row .mod { flex-basis: calc(50% - 6px); }   /* match 2-col grid */
+  .result-head { flex-direction: column; align-items: flex-start; }
+  .capacity { text-align: left; }
+}
