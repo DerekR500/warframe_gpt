@@ -6,8 +6,8 @@ A deployed web app that recommends *Warframe* mod builds using an LLM, grounded 
 
 > Note: the demo runs on Render's free tier, which sleeps after inactivity — the first request after idle can take ~30–50 seconds to wake.
 
-## Here is an example of the results for a Beginner level Volt build. 
-<img width="1301" height="868" alt="image" src="https://github.com/user-attachments/assets/64314572-d360-498b-aa38-4b2a78388406" />
+## Here is an example of the results for an Intermediate level Nidus Prime build. 
+<img width="1105" height="871" alt="image" src="https://github.com/user-attachments/assets/bac393cd-11d5-455e-bb96-d15babeb1934" />
 
 
 ---
